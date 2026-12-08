@@ -12,6 +12,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var STORAGE_KEY        = 'exitPopupLastShown';
   var hasShownThisPage   = false;
   var closeBtn           = overlay.querySelector('.uvapop__close');
+  var COUPON_CODE = 'DOZEDOZE5S';
 
   // ── Modo preview: barra de contexto ──────────────────────────────────────
   if (IS_PREVIEW) {

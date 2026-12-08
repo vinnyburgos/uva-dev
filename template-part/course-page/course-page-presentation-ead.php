@@ -1,7 +1,13 @@
 <?php
   $fieldsModality = $args['fieldsModality'];
   $fieldsCourse = $args['fieldsCourse'];
+  
+  // URL padrão de inscrição (sobrescrita pelo campo link_do_botao_inscricao, se preenchido)
   $linkButtonSubscription = 'https://www7.uva.br/inscricao/Home/IndexLab';
+  if (!empty($fieldsCourse['link_do_botao_inscricao'])) {
+    $linkButtonSubscription = $fieldsCourse['link_do_botao_inscricao'];
+  }
+
   $textButtonSubscription = $args['textSubscriptionText'];
   $campiPolos = $fieldsModality['campipolo'];
   
@@ -72,10 +78,10 @@
   <div style="display: flex;">
     <div class="presentation__register">
       <?php if($linkButtonSubscription) : ?>
-      <a id="btn_inscreva-se_registro-de-curso_ead" class="register__button btn btn--pink"><?php echo strlen($textButtonSubscription) > 0 ? $textButtonSubscription : 'Inscrição'; ?></a>
+      <a id="btn_inscreva-se_registro-de-curso_ead" href="<?php echo esc_url($linkButtonSubscription); ?>" class="register__button btn btn--pink"><?php echo strlen($textButtonSubscription) > 0 ? $textButtonSubscription : 'Inscrição'; ?></a>
       <?php endif;?>
       <?php if(!$linkButtonSubscription) : ?>
-      <a class="register__button btn btn--pink"><?php echo strlen($textButtonSubscription) > 0 ? $textButtonSubscription : 'Inscrição'; ?></a>
+      <a href="<?php echo esc_url($linkButtonSubscription); ?>" class="register__button btn btn--pink"><?php echo strlen($textButtonSubscription) > 0 ? $textButtonSubscription : 'Inscrição'; ?></a>
       <?php endif;?>
       <!--?php if($textSupportToSubscription && $subscriptionOpen) : ?>
         <div>
