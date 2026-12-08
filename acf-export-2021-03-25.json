@@ -1,0 +1,592 @@
+[
+    {
+        "key": "group_605a530fa05a1",
+        "title": "Seção - Campus",
+        "fields": [
+            {
+                "key": "field_605a53143aa0a",
+                "label": "Título Seção Campus",
+                "name": "titulo_secao_campus",
+                "type": "text",
+                "instructions": "Insira o título da Seção Campus",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "placeholder": "Ex: 1 CAMPUS VIRTUAL COMPLETO E 4 CAMPUS COM MAIS DE 35.000 M² DE INFRAESTRUTURA",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_605a536b3aa0b",
+                "label": "Campus",
+                "name": "campus",
+                "type": "repeater",
+                "instructions": "Cadastrar um novo campus",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "collapsed": "",
+                "min": 0,
+                "max": 5,
+                "layout": "block",
+                "button_label": "",
+                "sub_fields": [
+                    {
+                        "key": "field_605a539e3aa0c",
+                        "label": "Nome do Campus",
+                        "name": "nome_do_campus",
+                        "type": "text",
+                        "instructions": "Insira o nome do Campus",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "Ex: Campus EAD",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    },
+                    {
+                        "key": "field_605a53e03aa0e",
+                        "label": "Mídia",
+                        "name": "midia",
+                        "type": "select",
+                        "instructions": "Selecione o tipo de mídia",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "choices": {
+                            "Vídeo": "Vídeo",
+                            "Imagem": "Imagem"
+                        },
+                        "default_value": false,
+                        "allow_null": 0,
+                        "multiple": 0,
+                        "ui": 0,
+                        "return_format": "value",
+                        "ajax": 0,
+                        "placeholder": ""
+                    },
+                    {
+                        "key": "field_605a54213aa0f",
+                        "label": "Capa do Vídeo",
+                        "name": "capa_do_video",
+                        "type": "image",
+                        "instructions": "Insira aqui a capa do vídeo",
+                        "required": 0,
+                        "conditional_logic": [
+                            [
+                                {
+                                    "field": "field_605a53e03aa0e",
+                                    "operator": "==",
+                                    "value": "Vídeo"
+                                }
+                            ]
+                        ],
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "return_format": "array",
+                        "preview_size": "medium",
+                        "library": "all",
+                        "min_width": "",
+                        "min_height": "",
+                        "min_size": "",
+                        "max_width": "",
+                        "max_height": "",
+                        "max_size": "",
+                        "mime_types": ""
+                    },
+                    {
+                        "key": "field_605a54583aa10",
+                        "label": "URL Vídeo",
+                        "name": "url_video",
+                        "type": "url",
+                        "instructions": "Insira abaixo a URL do vídeo",
+                        "required": 0,
+                        "conditional_logic": [
+                            [
+                                {
+                                    "field": "field_605a53e03aa0e",
+                                    "operator": "==",
+                                    "value": "Vídeo"
+                                }
+                            ]
+                        ],
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "Ex: https:\/\/www.youtube.com\/watch?v=LjCzPp-MK48"
+                    },
+                    {
+                        "key": "field_605a54e53aa11",
+                        "label": "Frase do Vídeo",
+                        "name": "frase_do_video",
+                        "type": "text",
+                        "instructions": "Insira aqui frase que vai por cima do vídeo",
+                        "required": 0,
+                        "conditional_logic": [
+                            [
+                                {
+                                    "field": "field_605a53e03aa0e",
+                                    "operator": "==",
+                                    "value": "Vídeo"
+                                }
+                            ]
+                        ],
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "Ex: Conheça o EAD UVA",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    },
+                    {
+                        "key": "field_605a56193aa12",
+                        "label": "Foto",
+                        "name": "foto",
+                        "type": "image",
+                        "instructions": "Insira aqui a foto",
+                        "required": 0,
+                        "conditional_logic": [
+                            [
+                                {
+                                    "field": "field_605a53e03aa0e",
+                                    "operator": "==",
+                                    "value": "Imagem"
+                                }
+                            ]
+                        ],
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "return_format": "array",
+                        "preview_size": "medium",
+                        "library": "all",
+                        "min_width": "",
+                        "min_height": "",
+                        "min_size": "",
+                        "max_width": "",
+                        "max_height": "",
+                        "max_size": "",
+                        "mime_types": ""
+                    },
+                    {
+                        "key": "field_605a563a3aa13",
+                        "label": "Depoimento do Aluno",
+                        "name": "depoimento_do_aluno",
+                        "type": "text",
+                        "instructions": "Insira aqui o depoimento do aluno",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "Ex: Hoje eu consigo aproveitar toda a qualidade da UVA direto da minha casa.",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    },
+                    {
+                        "key": "field_605a565d3aa14",
+                        "label": "Nome do Aluno",
+                        "name": "nome_do_aluno",
+                        "type": "text",
+                        "instructions": "Insira aqui o nome do aluno",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "Ex: David Pereira",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    },
+                    {
+                        "key": "field_605a56853aa15",
+                        "label": "Curso do Aluno",
+                        "name": "curso_do_aluno",
+                        "type": "text",
+                        "instructions": "",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    },
+                    {
+                        "key": "field_605a569d3aa16",
+                        "label": "Título do Campus",
+                        "name": "titulo_do_campus",
+                        "type": "text",
+                        "instructions": "Insira aqui o título do campus",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    },
+                    {
+                        "key": "field_605a56ae3aa17",
+                        "label": "Descrição do Campus",
+                        "name": "descricao_do_campus",
+                        "type": "textarea",
+                        "instructions": "Insira aqui uma breve descrição do campus",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "maxlength": "",
+                        "rows": "",
+                        "new_lines": ""
+                    },
+                    {
+                        "key": "field_605a56c93aa18",
+                        "label": "Fotos Campus",
+                        "name": "fotos_campus",
+                        "type": "repeater",
+                        "instructions": "Insira aqui a fotos relacionadas ao campus",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "collapsed": "",
+                        "min": 0,
+                        "max": 0,
+                        "layout": "table",
+                        "button_label": "",
+                        "sub_fields": [
+                            {
+                                "key": "field_605a56e53aa19",
+                                "label": "Foto Campus",
+                                "name": "foto_campus_1",
+                                "type": "image",
+                                "instructions": "Insira a foto do campus",
+                                "required": 0,
+                                "conditional_logic": 0,
+                                "wrapper": {
+                                    "width": "",
+                                    "class": "",
+                                    "id": ""
+                                },
+                                "return_format": "array",
+                                "preview_size": "medium",
+                                "library": "all",
+                                "min_width": "",
+                                "min_height": "",
+                                "min_size": "",
+                                "max_width": "",
+                                "max_height": "",
+                                "max_size": "",
+                                "mime_types": ""
+                            },
+                            {
+                                "key": "field_605a56fd3aa1a",
+                                "label": "Foto Campus",
+                                "name": "foto_campus_2",
+                                "type": "image",
+                                "instructions": "Insira a foto do campus",
+                                "required": 0,
+                                "conditional_logic": 0,
+                                "wrapper": {
+                                    "width": "",
+                                    "class": "",
+                                    "id": ""
+                                },
+                                "return_format": "array",
+                                "preview_size": "medium",
+                                "library": "all",
+                                "min_width": "",
+                                "min_height": "",
+                                "min_size": "",
+                                "max_width": "",
+                                "max_height": "",
+                                "max_size": "",
+                                "mime_types": ""
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "page"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": ""
+    },
+    {
+        "key": "group_605a251603afa",
+        "title": "Seção - Depoimentos",
+        "fields": [
+            {
+                "key": "field_605a2540e9ab6",
+                "label": "Título da Seção",
+                "name": "titulo_da_secao",
+                "type": "text",
+                "instructions": "Adicione aqui o título da seção",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "placeholder": "Adicione aqui o título da seção",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_605a2563e9ab7",
+                "label": "Depoimentos",
+                "name": "depoimentos",
+                "type": "repeater",
+                "instructions": "Adicione aqui os depoimentos dos alunos",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "collapsed": "",
+                "min": 0,
+                "max": 3,
+                "layout": "block",
+                "button_label": "Adicionar Depoimento",
+                "sub_fields": [
+                    {
+                        "key": "field_605a2590e9ab8",
+                        "label": "Cor de Fundo Informações",
+                        "name": "cor_de_fundo_informacoes",
+                        "type": "color_picker",
+                        "instructions": "Selecione aqui a cor referente ao fundo onde ficam localizados as informações do depoimento",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": ""
+                    },
+                    {
+                        "key": "field_605a25c2e9ab9",
+                        "label": "Cor da Bolinha",
+                        "name": "cor_da_bolinha",
+                        "type": "color_picker",
+                        "instructions": "Selecione a cor da bolinha que fica ao lado do nome da profissão",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": ""
+                    },
+                    {
+                        "key": "field_605a3129f932e",
+                        "label": "Profissão",
+                        "name": "profissao",
+                        "type": "textarea",
+                        "instructions": "Insira aqui o texto da profissão\r\nObs: para ter um texto em múltiplas use enter",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "maxlength": "",
+                        "rows": "",
+                        "new_lines": "br"
+                    },
+                    {
+                        "key": "field_605a2634e9abb",
+                        "label": "Nome",
+                        "name": "nome",
+                        "type": "text",
+                        "instructions": "Insira aqui o nome do aluno",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "Ex: João Pedro",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    },
+                    {
+                        "key": "field_605a2642e9abc",
+                        "label": "Cor da Linha",
+                        "name": "cor_da_linha",
+                        "type": "color_picker",
+                        "instructions": "Selecione a cor da linha que fica após o nome do aluno",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": ""
+                    },
+                    {
+                        "key": "field_605a265fe9abd",
+                        "label": "Entitulação",
+                        "name": "entitulacao",
+                        "type": "text",
+                        "instructions": "Insira aqui a intitulação",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "Ex: Aluno, Ex-aluno",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    },
+                    {
+                        "key": "field_605a27e54f010",
+                        "label": "Cor de fundo da foto do aluno",
+                        "name": "cor_de_fundo_da_foto_do_aluno",
+                        "type": "color_picker",
+                        "instructions": "Selecione a cor da do fundo onde ficará a foto do aluno",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": ""
+                    },
+                    {
+                        "key": "field_605a28134f011",
+                        "label": "Foto do Aluno",
+                        "name": "foto_do_aluno",
+                        "type": "image",
+                        "instructions": "Faça o upload da foto do aluno",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "return_format": "array",
+                        "preview_size": "medium",
+                        "library": "all",
+                        "min_width": "",
+                        "min_height": "",
+                        "min_size": "",
+                        "max_width": "",
+                        "max_height": "",
+                        "max_size": "",
+                        "mime_types": ""
+                    }
+                ]
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "page"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": ""
+    }
+]

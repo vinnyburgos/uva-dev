@@ -1,0 +1,798 @@
+[
+    {
+        "key": "group_60be77af582d5",
+        "title": "Campos Página Biblioteca",
+        "fields": [
+            {
+                "key": "field_60be77ed204fe",
+                "label": "Banner",
+                "name": "banner",
+                "type": "group",
+                "instructions": "Os campos referentes ao banner da página",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "layout": "block",
+                "sub_fields": [
+                    {
+                        "key": "field_60be7829204ff",
+                        "label": "Título",
+                        "name": "titulo",
+                        "type": "text",
+                        "instructions": "Insira o título do banner",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    },
+                    {
+                        "key": "field_60be785f20500",
+                        "label": "Banner Desktop",
+                        "name": "banner_desktop",
+                        "type": "image",
+                        "instructions": "Insira a imagem do banner que aparecerá em dispositivos desktop",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "return_format": "array",
+                        "preview_size": "medium",
+                        "library": "all",
+                        "min_width": "",
+                        "min_height": "",
+                        "min_size": "",
+                        "max_width": "",
+                        "max_height": "",
+                        "max_size": "",
+                        "mime_types": "",
+                        "default_value": ""
+                    },
+                    {
+                        "key": "field_60be78a320501",
+                        "label": "Banner Mobile",
+                        "name": "banner_mobile",
+                        "type": "image",
+                        "instructions": "Insira a imagem do banner que aparecerá em dispositivos mobile",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "return_format": "array",
+                        "preview_size": "medium",
+                        "library": "all",
+                        "min_width": "",
+                        "min_height": "",
+                        "min_size": "",
+                        "max_width": "",
+                        "max_height": "",
+                        "max_size": "",
+                        "mime_types": "",
+                        "default_value": ""
+                    }
+                ]
+            },
+            {
+                "key": "field_60be7d23530ee",
+                "label": "Aviso",
+                "name": "aviso",
+                "type": "group",
+                "instructions": "Os campos referentes ao aviso sobre a devolução de livros",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "layout": "block",
+                "sub_fields": [
+                    {
+                        "key": "field_60be7d90530ef",
+                        "label": "Texto Atenção",
+                        "name": "texto_atencao",
+                        "type": "wysiwyg",
+                        "instructions": "Insira o texto do aviso",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "tabs": "all",
+                        "toolbar": "full",
+                        "media_upload": 1,
+                        "delay": 0
+                    }
+                ]
+            },
+            {
+                "key": "field_60be89a98d409",
+                "label": "Estrutura Biblioteca",
+                "name": "estrutura_biblioteca",
+                "type": "group",
+                "instructions": "Os campos referentes as estruturas das bibliotecas",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "layout": "block",
+                "sub_fields": [
+                    {
+                        "key": "field_60be8a118d40a",
+                        "label": "Título",
+                        "name": "titulo",
+                        "type": "text",
+                        "instructions": "Insira o título da seção de estrutura biblioteca",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    },
+                    {
+                        "key": "field_60be8a648d40b",
+                        "label": "Descrição",
+                        "name": "descricao",
+                        "type": "text",
+                        "instructions": "Insira a descrição da seção estrutura biblioteca",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    }
+                ]
+            },
+            {
+                "key": "field_60be8c5245cb3",
+                "label": "Biblioteca Virtual",
+                "name": "biblioteca_virtual",
+                "type": "group",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "layout": "block",
+                "sub_fields": [
+                    {
+                        "key": "field_60be8c6245cb4",
+                        "label": "Título",
+                        "name": "titulo",
+                        "type": "text",
+                        "instructions": "Insira o título da seção de biblioteca virtual",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    },
+                    {
+                        "key": "field_60be8c7b45cb5",
+                        "label": "Descrição",
+                        "name": "descricao",
+                        "type": "text",
+                        "instructions": "Insira a descrição da seção de biblioteca virtual",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    }
+                ]
+            },
+            {
+                "key": "field_60be8f90324f2",
+                "label": "Lista de Bibliotecas Virtuais",
+                "name": "lista_de_bibliotecas_virtuais",
+                "type": "group",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "layout": "block",
+                "sub_fields": [
+                    {
+                        "key": "field_60be94445bf8e",
+                        "label": "Listagem de bibliotecas",
+                        "name": "listagem_de_bibliotecas",
+                        "type": "repeater",
+                        "instructions": "",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "collapsed": "",
+                        "min": 0,
+                        "max": 0,
+                        "layout": "table",
+                        "button_label": "",
+                        "sub_fields": [
+                            {
+                                "key": "field_60be97225bf8f",
+                                "label": "Título",
+                                "name": "titulo",
+                                "type": "text",
+                                "instructions": "",
+                                "required": 0,
+                                "conditional_logic": 0,
+                                "wrapper": {
+                                    "width": "",
+                                    "class": "",
+                                    "id": ""
+                                },
+                                "default_value": "",
+                                "placeholder": "",
+                                "prepend": "",
+                                "append": "",
+                                "maxlength": ""
+                            },
+                            {
+                                "key": "field_60be972c5bf90",
+                                "label": "Descrição",
+                                "name": "descricao",
+                                "type": "textarea",
+                                "instructions": "",
+                                "required": 0,
+                                "conditional_logic": 0,
+                                "wrapper": {
+                                    "width": "",
+                                    "class": "",
+                                    "id": ""
+                                },
+                                "default_value": "",
+                                "placeholder": "",
+                                "maxlength": "",
+                                "rows": "",
+                                "new_lines": "br"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "key": "field_60bf7ee14cba3",
+                "label": "Biblioteca Setorial",
+                "name": "biblioteca_setorial",
+                "type": "group",
+                "instructions": "Os campos referentes a biblioteca setorial",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "layout": "block",
+                "sub_fields": [
+                    {
+                        "key": "field_60bf7ef54cba4",
+                        "label": "Título",
+                        "name": "titulo",
+                        "type": "text",
+                        "instructions": "Insira o título da seção biblioteca setorial",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    },
+                    {
+                        "key": "field_60bf8166ab0b0",
+                        "label": "Listagem de Biblioteca Setorial",
+                        "name": "listagem_de_biblioteca_setorial",
+                        "type": "repeater",
+                        "instructions": "",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "collapsed": "",
+                        "min": 0,
+                        "max": 0,
+                        "layout": "block",
+                        "button_label": "",
+                        "sub_fields": [
+                            {
+                                "key": "field_60bf8365ab0b1",
+                                "label": "titulo",
+                                "name": "titulo",
+                                "type": "text",
+                                "instructions": "Insira o título com o local da biblioteca",
+                                "required": 0,
+                                "conditional_logic": 0,
+                                "wrapper": {
+                                    "width": "",
+                                    "class": "",
+                                    "id": ""
+                                },
+                                "default_value": "",
+                                "placeholder": "",
+                                "prepend": "",
+                                "append": "",
+                                "maxlength": ""
+                            },
+                            {
+                                "key": "field_60bf83f5ab0b2",
+                                "label": "Descrição",
+                                "name": "descricao",
+                                "type": "textarea",
+                                "instructions": "Insira a descrição sobre a biblioteca",
+                                "required": 0,
+                                "conditional_logic": 0,
+                                "wrapper": {
+                                    "width": "",
+                                    "class": "",
+                                    "id": ""
+                                },
+                                "default_value": "",
+                                "placeholder": "",
+                                "maxlength": "",
+                                "rows": "",
+                                "new_lines": "br"
+                            },
+                            {
+                                "key": "field_60bf841dab0b3",
+                                "label": "Imagem",
+                                "name": "imagem",
+                                "type": "image",
+                                "instructions": "Insira a imagem da biblioteca",
+                                "required": 0,
+                                "conditional_logic": 0,
+                                "wrapper": {
+                                    "width": "",
+                                    "class": "",
+                                    "id": ""
+                                },
+                                "return_format": "array",
+                                "preview_size": "medium",
+                                "library": "all",
+                                "min_width": "",
+                                "min_height": "",
+                                "min_size": "",
+                                "max_width": "",
+                                "max_height": "",
+                                "max_size": "",
+                                "mime_types": "",
+                                "default_value": ""
+                            },
+                            {
+                                "key": "field_60bf846bab0b4",
+                                "label": "Botão",
+                                "name": "botao",
+                                "type": "text",
+                                "instructions": "Insira o texto do botão para saber mais sobre a biblioteca",
+                                "required": 0,
+                                "conditional_logic": 0,
+                                "wrapper": {
+                                    "width": "",
+                                    "class": "",
+                                    "id": ""
+                                },
+                                "default_value": "",
+                                "placeholder": "",
+                                "prepend": "",
+                                "append": "",
+                                "maxlength": ""
+                            }
+                        ]
+                    },
+                    {
+                        "key": "field_60bf94cc14561",
+                        "label": "Modal Bibliotecas",
+                        "name": "modal_bibliotecas",
+                        "type": "group",
+                        "instructions": "Os campos referentes aos modais de cada biblioteca",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "layout": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_60bfae3d94b9f",
+                                "label": "Listagem de Modal",
+                                "name": "listagem_de_modal",
+                                "type": "repeater",
+                                "instructions": "",
+                                "required": 0,
+                                "conditional_logic": 0,
+                                "wrapper": {
+                                    "width": "",
+                                    "class": "",
+                                    "id": ""
+                                },
+                                "collapsed": "",
+                                "min": 0,
+                                "max": 0,
+                                "layout": "block",
+                                "button_label": "",
+                                "sub_fields": [
+                                    {
+                                        "key": "field_60bfae7a94ba0",
+                                        "label": "Título",
+                                        "name": "titulo",
+                                        "type": "text",
+                                        "instructions": "Insira o título da biblioteca em questão",
+                                        "required": 0,
+                                        "conditional_logic": 0,
+                                        "wrapper": {
+                                            "width": "",
+                                            "class": "",
+                                            "id": ""
+                                        },
+                                        "default_value": "",
+                                        "placeholder": "",
+                                        "prepend": "",
+                                        "append": "",
+                                        "maxlength": ""
+                                    },
+                                    {
+                                        "key": "field_60bfae8494ba1",
+                                        "label": "Imagem Modal",
+                                        "name": "imagem_modal",
+                                        "type": "image",
+                                        "instructions": "Insira a imagem da biblioteca",
+                                        "required": 0,
+                                        "conditional_logic": 0,
+                                        "wrapper": {
+                                            "width": "",
+                                            "class": "",
+                                            "id": ""
+                                        },
+                                        "return_format": "array",
+                                        "preview_size": "medium",
+                                        "library": "all",
+                                        "min_width": "",
+                                        "min_height": "",
+                                        "min_size": "",
+                                        "max_width": "",
+                                        "max_height": "",
+                                        "max_size": "",
+                                        "mime_types": "",
+                                        "default_value": ""
+                                    },
+                                    {
+                                        "key": "field_60bfaeaf94ba2",
+                                        "label": "Funcionamento",
+                                        "name": "funcionamento",
+                                        "type": "wysiwyg",
+                                        "instructions": "Insira os horários e dias de funcionamento da biblioteca",
+                                        "required": 0,
+                                        "conditional_logic": 0,
+                                        "wrapper": {
+                                            "width": "",
+                                            "class": "",
+                                            "id": ""
+                                        },
+                                        "default_value": "",
+                                        "tabs": "all",
+                                        "toolbar": "full",
+                                        "media_upload": 1,
+                                        "delay": 0
+                                    },
+                                    {
+                                        "key": "field_60bfaeda94ba3",
+                                        "label": "Localização",
+                                        "name": "localizacao",
+                                        "type": "wysiwyg",
+                                        "instructions": "Insira a localização da biblioteca",
+                                        "required": 0,
+                                        "conditional_logic": 0,
+                                        "wrapper": {
+                                            "width": "",
+                                            "class": "",
+                                            "id": ""
+                                        },
+                                        "default_value": "",
+                                        "tabs": "all",
+                                        "toolbar": "full",
+                                        "media_upload": 1,
+                                        "delay": 0
+                                    },
+                                    {
+                                        "key": "field_60bfaef294ba4",
+                                        "label": "Telefones",
+                                        "name": "telefones",
+                                        "type": "wysiwyg",
+                                        "instructions": "Insira os telefones para contato",
+                                        "required": 0,
+                                        "conditional_logic": 0,
+                                        "wrapper": {
+                                            "width": "",
+                                            "class": "",
+                                            "id": ""
+                                        },
+                                        "default_value": "",
+                                        "tabs": "all",
+                                        "toolbar": "full",
+                                        "media_upload": 1,
+                                        "delay": 0
+                                    },
+                                    {
+                                        "key": "field_60bfaf0594ba5",
+                                        "label": "Email",
+                                        "name": "email",
+                                        "type": "wysiwyg",
+                                        "instructions": "Insira o email para contato",
+                                        "required": 0,
+                                        "conditional_logic": 0,
+                                        "wrapper": {
+                                            "width": "",
+                                            "class": "",
+                                            "id": ""
+                                        },
+                                        "default_value": "",
+                                        "tabs": "all",
+                                        "toolbar": "full",
+                                        "media_upload": 1,
+                                        "delay": 0
+                                    },
+                                    {
+                                        "key": "field_60bfaf1b94ba6",
+                                        "label": "Parágrafo",
+                                        "name": "paragrafo",
+                                        "type": "textarea",
+                                        "instructions": "Insira a descrição sobre a biblioteca",
+                                        "required": 0,
+                                        "conditional_logic": 0,
+                                        "wrapper": {
+                                            "width": "",
+                                            "class": "",
+                                            "id": ""
+                                        },
+                                        "default_value": "",
+                                        "placeholder": "",
+                                        "maxlength": "",
+                                        "rows": "",
+                                        "new_lines": "br"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "key": "field_60bfcef10bf40",
+                "label": "Simulação",
+                "name": "simulacao",
+                "type": "group",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "layout": "block",
+                "sub_fields": [
+                    {
+                        "key": "field_60bfd36198d71",
+                        "label": "Título Simulação",
+                        "name": "titulo_simulacao",
+                        "type": "text",
+                        "instructions": "Insira o título da área de simulação",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    },
+                    {
+                        "key": "field_60bfd38998d72",
+                        "label": "Lista de Informações",
+                        "name": "lista_de_informacoes",
+                        "type": "repeater",
+                        "instructions": "",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "collapsed": "",
+                        "min": 0,
+                        "max": 0,
+                        "layout": "table",
+                        "button_label": "",
+                        "sub_fields": [
+                            {
+                                "key": "field_60bfd3a198d73",
+                                "label": "Título item",
+                                "name": "titulo_item",
+                                "type": "text",
+                                "instructions": "",
+                                "required": 0,
+                                "conditional_logic": 0,
+                                "wrapper": {
+                                    "width": "",
+                                    "class": "",
+                                    "id": ""
+                                },
+                                "default_value": "",
+                                "placeholder": "",
+                                "prepend": "",
+                                "append": "",
+                                "maxlength": ""
+                            },
+                            {
+                                "key": "field_60bfd3c998d74",
+                                "label": "Botão Url",
+                                "name": "botao_url",
+                                "type": "url",
+                                "instructions": "Insira a url do botão",
+                                "required": 0,
+                                "conditional_logic": 0,
+                                "wrapper": {
+                                    "width": "",
+                                    "class": "",
+                                    "id": ""
+                                },
+                                "default_value": "",
+                                "placeholder": ""
+                            },
+                            {
+                                "key": "field_60bfd40798d75",
+                                "label": "Botão Texto",
+                                "name": "botao_texto",
+                                "type": "text",
+                                "instructions": "",
+                                "required": 0,
+                                "conditional_logic": 0,
+                                "wrapper": {
+                                    "width": "",
+                                    "class": "",
+                                    "id": ""
+                                },
+                                "default_value": "",
+                                "placeholder": "",
+                                "prepend": "",
+                                "append": "",
+                                "maxlength": ""
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "key": "field_60bfda16c54b5",
+                "label": "Contato Biblioteca Whatsapp",
+                "name": "contato_biblioteca_whatsapp",
+                "type": "group",
+                "instructions": "Os campos referentes ao contato com a biblioteca em caso de dúvida pelo WhatsApp",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "layout": "block",
+                "sub_fields": [
+                    {
+                        "key": "field_60bfdb78c54b9",
+                        "label": "Número WhatsApp",
+                        "name": "numero_whatsapp",
+                        "type": "text",
+                        "instructions": "Insira o número de contato do whatsapp com o (DDD)",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    }
+                ]
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "page_template",
+                    "operator": "==",
+                    "value": "page-library.php"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": [
+            "the_content"
+        ],
+        "active": true,
+        "description": ""
+    }
+]

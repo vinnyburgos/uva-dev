@@ -1,0 +1,54 @@
+
+/* ===== Overlay ===== */
+.uvapop__overlay{
+  display:none;
+  position:fixed; inset:0;
+  background:rgba(0,0,0,.7);
+  z-index:999999;
+}
+/* ===== Dialog ===== */
+.uvapop__dialog{
+  background:#00427A;
+  color:#fff;
+  width:min(92vw, 760px);      /* mais largo, responsivo */
+  margin:7vh auto;
+  padding:42px 40px 32px;
+  border-radius:12px;
+  position:relative;
+  text-align:center;
+  font-family: Arial, Helvetica, sans-serif;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+/* Close */
+.uvapop__close{
+  position:absolute; top:10px; right:16px;
+  background:none; border:none; color:#fff;
+  font-size:30px; line-height:1; cursor:pointer;
+}
+/* Logo */
+.uvapop__logo{ font-size:56px; font-weight:800; margin:0; }
+.uvapop__dot{ color:#FFD200; }
+/* Textos */
+.uvapop__pretitle{ font-size:24px; font-weight:800; margin:14px 0 10px; }
+.uvapop__title{ color:#FFD200; font-size:22px; font-weight:800; margin:8px 0 12px; }
+.uvapop__date{ font-size:18px; font-weight:700; margin:0 0 18px; }
+.uvapop__offer{ font-size:22px; line-height:1.55; margin:18px 0 24px; font-weight:800; }
+.uvapop__yellow{ color:#FFD200; }
+/* CTA */
+.uvapop__cta{
+  display:inline-block;
+  background:#FFD200; color:#00427A;
+  text-decoration:none; font-weight:800;
+  padding:18px 28px; border-radius:8px; font-size:18px;
+  transition:filter .2s ease;
+}
+.uvapop__cta:hover{ filter:brightness(.95); }
+/* Rodapé */
+.uvapop__small{ font-size:12px; opacity:.95; margin-top:18px; }
+/* Mobile ajustes finos */
+@media (max-width:480px){
+  .uvapop__logo{ font-size:44px; }
+  .uvapop__pretitle{ font-size:20px; }
+  .uvapop__title{ font-size:19px; }
+  .uvapop__offer{ font-size:19px; }
+}

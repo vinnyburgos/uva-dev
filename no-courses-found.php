@@ -1,0 +1,1 @@
+<h2 class="no-courses-found-message">Não há cursos disponiveis para os filtros selecionados</h2>

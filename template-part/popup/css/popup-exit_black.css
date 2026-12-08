@@ -1,0 +1,179 @@
+
+/* ===== Overlay ===== */
+.uvapop__overlay{
+  display:none;
+  position:fixed; inset:0;
+  background:rgba(0,0,0,.7);
+  z-index:999999;
+}
+/* ===== Dialog ===== */
+.uvapop__dialog{
+  background:#00427A;
+  color:#fff;
+  width:min(92vw, 760px);      /* mais largo, responsivo */
+  margin:7vh auto;
+  padding:42px 40px 32px;
+  border-radius:12px;
+  position:relative;
+  text-align:center;
+  font-family: Arial, Helvetica, sans-serif;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+/* Close */
+.uvapop__close{
+  position:absolute; top:10px; right:16px;
+  background:none; border:none; color:#fff;
+  font-size:30px; line-height:1; cursor:pointer;
+}
+/* Logo */
+.uvapop__logo{ font-size:56px; font-weight:800; margin:0; }
+.uvapop__dot{ color:#FFD200; }
+/* Textos */
+.uvapop__pretitle{ font-size:24px; font-weight:800; margin:14px 0 10px; }
+.uvapop__title{ color:#FFD200; font-size:22px; font-weight:800; margin:8px 0 12px; }
+.uvapop__date{ font-size:18px; font-weight:700; margin:0 0 18px; }
+.uvapop__offer{ font-size:22px; line-height:1.55; margin:18px 0 24px; font-weight:800; }
+.uvapop__yellow{ color:#FFD200; }
+/* CTA */
+.uvapop__cta{
+  display:inline-block;
+  background:#FFD200; color:#00427A;
+  text-decoration:none; font-weight:800;
+  padding:18px 28px; border-radius:8px; font-size:18px;
+  transition:filter .2s ease;
+}
+.uvapop__cta:hover{ filter:brightness(.95); }
+/* Rodapé */
+.uvapop__small{ font-size:12px; opacity:.95; margin-top:18px; }
+/* Mobile ajustes finos */
+@media (max-width:480px){
+  .uvapop__logo{ font-size:44px; }
+  .uvapop__pretitle{ font-size:20px; }
+  .uvapop__title{ font-size:19px; }
+  .uvapop__offer{ font-size:19px; }
+}
+
+/* ===== Popup da Black ===== */
+
+.bg-da-black {
+    background: linear-gradient(227deg, #7F0140, #0A090A, #E50173);
+    background-size: 400% 400%;
+
+    -webkit-animation: AnimationName 32s ease infinite;
+    -moz-animation: AnimationName 32s ease infinite;
+    -o-animation: AnimationName 32s ease infinite;
+    animation: AnimationName 32s ease infinite;
+    
+    padding: 10px 40px 15px;
+}
+
+@-webkit-keyframes AnimationName {
+    0%{background-position:0% 53%}
+    50%{background-position:100% 48%}
+    100%{background-position:0% 53%}
+}
+@-moz-keyframes AnimationName {
+    0%{background-position:0% 53%}
+    50%{background-position:100% 48%}
+    100%{background-position:0% 53%}
+}
+@-o-keyframes AnimationName {
+    0%{background-position:0% 53%}
+    50%{background-position:100% 48%}
+    100%{background-position:0% 53%}
+}
+@keyframes AnimationName {
+    0%{background-position:0% 53%}
+    50%{background-position:100% 48%}
+    100%{background-position:0% 53%}
+}
+
+.bg-da-black .uvapop__body {
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+.bg-da-black img#logo-black {
+    max-width: 250px;
+    width: 100%;
+    height: auto;
+}
+
+.bg-da-black div#selo-de-desconto {
+    display: flex;
+    flex-direction: row;
+    background: #020202;
+    width: fit-content;
+    align-items: center;
+    margin: auto auto 10px;
+    border: 2px solid #fff;
+    border-radius: 47px;
+    padding: 0px 15px;
+    box-shadow: 0 0 15.13px 0 #FFD600;
+    gap: 2px;
+}
+
+.bg-da-black div#selo-de-desconto h3{
+    text-transform: uppercase;
+    font-family: 'futura-pt';
+    font-weight: 700;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    text-align: left;
+    margin: 0;
+    padding: 0 8px;
+    line-height: 1em;
+}
+
+.bg-da-black div#selo-de-desconto h3:first-child {
+    font-size: 19px;
+}
+
+.bg-da-black div#selo-de-desconto h3:nth-child(3) {
+    font-size: 13px;
+    color: #fff;
+}
+
+.bg-da-black div#porcentagem {
+    background: #FFD600;
+    border: 1.5px solid #fff;
+    border-radius: 47px;
+    color: #000;
+    max-height: 58px;
+    width: max-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: -2px auto -2px;
+}
+
+.bg-da-black div#selo-de-desconto div#porcentagem h3 {
+    font-size: 54px;
+}
+
+.bg-da-black .uvapop__body > h3 {
+    text-transform: uppercase;
+}
+
+.bg-da-black a.uvapop__cta {
+    box-shadow: 0px 0px 11.38px 0px #ffd600;
+    border: 1.5px solid #fff;
+    border-radius: 35px;
+    color: #000;
+    max-height: 45px;
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    padding: 15px 55px;
+    margin: 5px auto 20px;
+    font-size: 17px;
+}
+
+.bg-da-black p.uvapop__small {
+    margin: 0;
+    font-size: 10px;
+}

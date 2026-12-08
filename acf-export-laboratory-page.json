@@ -1,0 +1,350 @@
+[
+    {
+        "key": "group_6085830caadd9",
+        "title": "Seção - Estrutura dos Laboratórios",
+        "fields": [
+            {
+                "key": "field_6085830cc5198",
+                "label": "Slide Estrutura dos Laboratórios",
+                "name": "slide_estrutura_do_laboratorio",
+                "type": "repeater",
+                "instructions": "Adicione um novo slide clicando no botão abaixo",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "collapsed": "",
+                "min": 0,
+                "max": 5,
+                "layout": "block",
+                "button_label": "Adicionar um novo slide",
+                "sub_fields": [
+                    {
+                        "key": "field_6085830d053a6",
+                        "label": "Título Box Texto",
+                        "name": "titulo_box_texto",
+                        "type": "text",
+                        "instructions": "Insira aqui o título do texto com no máximo 31 caracteres",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": 55
+                    },
+                    {
+                        "key": "field_6085830d0c9a1",
+                        "label": "Texto Depoimento",
+                        "name": "texto_depoimento",
+                        "type": "textarea",
+                        "instructions": "Insira o aqui o depoimento do aluno (para quebrar as linhas basta dar um enter)",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "maxlength": "",
+                        "rows": "",
+                        "new_lines": ""
+                    },
+                    {
+                        "key": "field_6085830d10382",
+                        "label": "Nome do Aluno Depoimento",
+                        "name": "nome_do_aluno_depoimento",
+                        "type": "text",
+                        "instructions": "Insira o nome do aluno referente ao depoimento",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    },
+                    {
+                        "key": "field_6085830d13d7a",
+                        "label": "Curso do Aluno Do Depoimento",
+                        "name": "curso_do_aluno_do_depoimento",
+                        "type": "text",
+                        "instructions": "Insira aqui o nome do curso do aluno",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    },
+                    {
+                        "key": "field_6085830cdbd88",
+                        "label": "Mídia",
+                        "name": "midia",
+                        "type": "select",
+                        "instructions": "Selecione um tipo de mídia",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "choices": {
+                            "Imagem": "Imagem",
+                            "Vídeo": "Vídeo"
+                        },
+                        "default_value": false,
+                        "allow_null": 0,
+                        "multiple": 0,
+                        "ui": 0,
+                        "return_format": "value",
+                        "ajax": 0,
+                        "placeholder": ""
+                    },
+                    {
+                        "key": "field_6085830cdf7c1",
+                        "label": "Adicionar Capa do Vídeo",
+                        "name": "adicionar_capa_do_video",
+                        "type": "image",
+                        "instructions": "Adicione aqui a capa do vídeo",
+                        "required": 0,
+                        "conditional_logic": [
+                            [
+                                {
+                                    "field": "field_6085830cdbd88",
+                                    "operator": "==",
+                                    "value": "Vídeo"
+                                }
+                            ]
+                        ],
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "return_format": "array",
+                        "preview_size": "medium",
+                        "library": "all",
+                        "min_width": "",
+                        "min_height": "",
+                        "min_size": "",
+                        "max_width": "",
+                        "max_height": "",
+                        "max_size": "",
+                        "mime_types": ""
+                    },
+                    {
+                        "key": "field_6085830ce32d4",
+                        "label": "Adicionar Capa do Vídeo Mobile",
+                        "name": "adicionar_capa_do_video_mobile",
+                        "type": "image",
+                        "instructions": "Adicione aqui a capa do vídeo mobile",
+                        "required": 0,
+                        "conditional_logic": [
+                            [
+                                {
+                                    "field": "field_6085830cdbd88",
+                                    "operator": "==",
+                                    "value": "Vídeo"
+                                }
+                            ]
+                        ],
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "return_format": "array",
+                        "preview_size": "medium",
+                        "library": "all",
+                        "min_width": "",
+                        "min_height": "",
+                        "min_size": "",
+                        "max_width": "",
+                        "max_height": "",
+                        "max_size": "",
+                        "mime_types": ""
+                    },
+                    {
+                        "key": "field_6085830ce6e34",
+                        "label": "URL do Vídeo",
+                        "name": "url_do_video",
+                        "type": "url",
+                        "instructions": "Adicione aqui a url do vídeo",
+                        "required": 0,
+                        "conditional_logic": [
+                            [
+                                {
+                                    "field": "field_6085830cdbd88",
+                                    "operator": "==",
+                                    "value": "Vídeo"
+                                }
+                            ]
+                        ],
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "Ex: https:\/\/www.youtube.com\/embed\/6stlCkUDG_s"
+                    },
+                    {
+                        "key": "field_6085830cea81a",
+                        "label": "Frase de Call to Action",
+                        "name": "frase_de_call_to_action",
+                        "type": "text",
+                        "instructions": "Insira aqui a frase que vai por cima",
+                        "required": 0,
+                        "conditional_logic": [
+                            [
+                                {
+                                    "field": "field_6085830cdbd88",
+                                    "operator": "==",
+                                    "value": "Vídeo"
+                                }
+                            ]
+                        ],
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    },
+                    {
+                        "key": "field_6085830cee16a",
+                        "label": "Foto de Mídia",
+                        "name": "foto_de_midia",
+                        "type": "image",
+                        "instructions": "Insira aqui a foto de mídia",
+                        "required": 0,
+                        "conditional_logic": [
+                            [
+                                {
+                                    "field": "field_6085830cdbd88",
+                                    "operator": "==",
+                                    "value": "Imagem"
+                                }
+                            ]
+                        ],
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "return_format": "array",
+                        "preview_size": "medium",
+                        "library": "all",
+                        "min_width": "",
+                        "min_height": "",
+                        "min_size": "",
+                        "max_width": "",
+                        "max_height": "",
+                        "max_size": "",
+                        "mime_types": ""
+                    },
+                    {
+                        "key": "field_6085830cf1d08",
+                        "label": "Foto de Mídia Mobile",
+                        "name": "foto_de_midia_mobile",
+                        "type": "image",
+                        "instructions": "Insira aqui a foto de mídia Mobile",
+                        "required": 0,
+                        "conditional_logic": [
+                            [
+                                {
+                                    "field": "field_6085830cdbd88",
+                                    "operator": "==",
+                                    "value": "Imagem"
+                                }
+                            ]
+                        ],
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "return_format": "array",
+                        "preview_size": "medium",
+                        "library": "all",
+                        "min_width": "",
+                        "min_height": "",
+                        "min_size": "",
+                        "max_width": "",
+                        "max_height": "",
+                        "max_size": "",
+                        "mime_types": ""
+                    },
+                    {
+                        "key": "field_6085830d016d5",
+                        "label": "Foto Secundária",
+                        "name": "foto_secundaria",
+                        "type": "image",
+                        "instructions": "Insira aqui a foto secundária que fica após a mídia principal",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "return_format": "array",
+                        "preview_size": "medium",
+                        "library": "all",
+                        "min_width": "",
+                        "min_height": "",
+                        "min_size": "",
+                        "max_width": "",
+                        "max_height": "",
+                        "max_size": "",
+                        "mime_types": ""
+                    }
+                ]
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "page",
+                    "operator": "==",
+                    "value": "550"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": ""
+    }
+]

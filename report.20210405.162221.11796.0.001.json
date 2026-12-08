@@ -1,0 +1,484 @@
+
+{
+  "header": {
+    "reportVersion": 1,
+    "event": "Allocation failed - JavaScript heap out of memory",
+    "trigger": "FatalError",
+    "filename": "report.20210405.162221.11796.0.001.json",
+    "dumpEventTime": "2021-04-05T16:22:21Z",
+    "dumpEventTimeStamp": "1617650541473",
+    "processId": 11796,
+    "cwd": "C:\\laragon\\www\\uva\\wp-content\\themes\\uva-theme",
+    "commandLine": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\laragon\\www\\uva\\wp-content\\themes\\uva-theme\\node_modules\\.bin\\\\..\\gulp\\bin\\gulp.js",
+      "dev"
+    ],
+    "nodejsVersion": "v12.8.0",
+    "wordSize": 64,
+    "arch": "x64",
+    "platform": "win32",
+    "componentVersions": {
+      "node": "12.8.0",
+      "v8": "7.5.288.22-node.16",
+      "uv": "1.30.1",
+      "zlib": "1.2.11",
+      "brotli": "1.0.7",
+      "ares": "1.15.0",
+      "modules": "72",
+      "nghttp2": "1.39.1",
+      "napi": "4",
+      "llhttp": "1.1.4",
+      "http_parser": "2.8.0",
+      "openssl": "1.1.1c",
+      "cldr": "35.1",
+      "icu": "64.2",
+      "tz": "2019a",
+      "unicode": "12.1"
+    },
+    "release": {
+      "name": "node",
+      "headersUrl": "https://nodejs.org/download/release/v12.8.0/node-v12.8.0-headers.tar.gz",
+      "sourceUrl": "https://nodejs.org/download/release/v12.8.0/node-v12.8.0.tar.gz",
+      "libUrl": "https://nodejs.org/download/release/v12.8.0/win-x64/node.lib"
+    },
+    "osName": "Windows_NT",
+    "osRelease": "10.0.19041",
+    "osVersion": "Windows 10 Pro",
+    "osMachine": "x86_64",
+    "cpus": [
+      {
+        "model": "Intel(R) Core(TM) i3-7100U CPU @ 2.40GHz",
+        "speed": 2400,
+        "user": 13030187,
+        "nice": 0,
+        "sys": 7915468,
+        "idle": 45607890,
+        "irq": 1400796
+      },
+      {
+        "model": "Intel(R) Core(TM) i3-7100U CPU @ 2.40GHz",
+        "speed": 2400,
+        "user": 12696390,
+        "nice": 0,
+        "sys": 5467906,
+        "idle": 48389000,
+        "irq": 144953
+      },
+      {
+        "model": "Intel(R) Core(TM) i3-7100U CPU @ 2.40GHz",
+        "speed": 2400,
+        "user": 15828390,
+        "nice": 0,
+        "sys": 5592640,
+        "idle": 45132265,
+        "irq": 105828
+      },
+      {
+        "model": "Intel(R) Core(TM) i3-7100U CPU @ 2.40GHz",
+        "speed": 2400,
+        "user": 14500796,
+        "nice": 0,
+        "sys": 4926140,
+        "idle": 47126343,
+        "irq": 80281
+      }
+    ],
+    "networkInterfaces": [
+      {
+        "name": "Wi-Fi",
+        "internal": false,
+        "mac": "88:78:73:bc:67:9f",
+        "address": "2804:5f80:70ce:fe00:2415:1ea9:833a:480e",
+        "netmask": "ffff:ffff:ffff:ffff::",
+        "family": "IPv6",
+        "scopeid": 0
+      },
+      {
+        "name": "Wi-Fi",
+        "internal": false,
+        "mac": "88:78:73:bc:67:9f",
+        "address": "2804:5f80:70ce:fe00:8854:b3ad:aae6:2f2f",
+        "netmask": "ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff",
+        "family": "IPv6",
+        "scopeid": 0
+      },
+      {
+        "name": "Wi-Fi",
+        "internal": false,
+        "mac": "88:78:73:bc:67:9f",
+        "address": "fe80::2415:1ea9:833a:480e",
+        "netmask": "ffff:ffff:ffff:ffff::",
+        "family": "IPv6",
+        "scopeid": 17
+      },
+      {
+        "name": "Wi-Fi",
+        "internal": false,
+        "mac": "88:78:73:bc:67:9f",
+        "address": "192.168.18.4",
+        "netmask": "255.255.255.0",
+        "family": "IPv4"
+      },
+      {
+        "name": "Loopback Pseudo-Interface 1",
+        "internal": true,
+        "mac": "00:00:00:00:00:00",
+        "address": "::1",
+        "netmask": "ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff",
+        "family": "IPv6",
+        "scopeid": 0
+      },
+      {
+        "name": "Loopback Pseudo-Interface 1",
+        "internal": true,
+        "mac": "00:00:00:00:00:00",
+        "address": "127.0.0.1",
+        "netmask": "255.0.0.0",
+        "family": "IPv4"
+      }
+    ],
+    "host": "DESKTOP-3UCUN0H"
+  },
+  "javascriptStack": {
+    "message": "No stack.",
+    "stack": [
+      "Unavailable."
+    ]
+  },
+  "nativeStack": [
+    {
+      "pc": "0x00007ff768666d99",
+      "symbol": "std::basic_ostream<char,std::char_traits<char> >::operator<<+10873"
+    },
+    {
+      "pc": "0x00007ff76866b38c",
+      "symbol": "std::basic_ostream<char,std::char_traits<char> >::operator<<+28780"
+    },
+    {
+      "pc": "0x00007ff76866a338",
+      "symbol": "std::basic_ostream<char,std::char_traits<char> >::operator<<+24600"
+    },
+    {
+      "pc": "0x00007ff768754f3b",
+      "symbol": "v8::base::CPU::has_sse+37691"
+    },
+    {
+      "pc": "0x00007ff768f3bc1e",
+      "symbol": "v8::Isolate::ReportExternalAllocationLimitReached+94"
+    },
+    {
+      "pc": "0x00007ff768f23f6a",
+      "symbol": "v8::SharedArrayBuffer::Externalize+842"
+    },
+    {
+      "pc": "0x00007ff768db567c",
+      "symbol": "v8::internal::Heap::EphemeronKeyWriteBarrierFromCode+1436"
+    },
+    {
+      "pc": "0x00007ff768dbd59f",
+      "symbol": "v8::internal::Heap::OldGenerationSizeOfObjects+4879"
+    },
+    {
+      "pc": "0x00007ff768db3843",
+      "symbol": "v8::internal::Heap::CollectGarbage+1235"
+    },
+    {
+      "pc": "0x00007ff768db20d4",
+      "symbol": "v8::internal::Heap::AddRetainedMap+2292"
+    },
+    {
+      "pc": "0x00007ff768dd0bb5",
+      "symbol": "v8::internal::Factory::NewFillerObject+53"
+    },
+    {
+      "pc": "0x00007ff768b86f2d",
+      "symbol": "v8::internal::interpreter::JumpTableTargetOffsets::iterator::operator=+3757"
+    },
+    {
+      "pc": "0x00007ff76935b06d",
+      "symbol": "v8::internal::SetupIsolateDelegate::SetupHeap+614605"
+    },
+    {
+      "pc": "0x00007ff7692ced1c",
+      "symbol": "v8::internal::SetupIsolateDelegate::SetupHeap+40316"
+    },
+    {
+      "pc": "0x0000034ada71becb",
+      "symbol": ""
+    }
+  ],
+  "javascriptHeap": {
+    "totalMemory": 2152239104,
+    "totalCommittedMemory": 2152239104,
+    "usedMemory": 2138447640,
+    "availableMemory": 50705688,
+    "memoryLimit": 2197815296,
+    "heapSpaces": {
+      "read_only_space": {
+        "memorySize": 262144,
+        "committedMemory": 262144,
+        "capacity": 261832,
+        "used": 31960,
+        "available": 229872
+      },
+      "new_space": {
+        "memorySize": 2097152,
+        "committedMemory": 2097152,
+        "capacity": 1047328,
+        "used": 180496,
+        "available": 866832
+      },
+      "old_space": {
+        "memorySize": 2018127872,
+        "committedMemory": 2018127872,
+        "capacity": 2011687592,
+        "used": 2008702128,
+        "available": 2985464
+      },
+      "code_space": {
+        "memorySize": 2523136,
+        "committedMemory": 2523136,
+        "capacity": 1971552,
+        "used": 1971552,
+        "available": 0
+      },
+      "map_space": {
+        "memorySize": 3674112,
+        "committedMemory": 3674112,
+        "capacity": 2153440,
+        "used": 2153440,
+        "available": 0
+      },
+      "large_object_space": {
+        "memorySize": 124932096,
+        "committedMemory": 124932096,
+        "capacity": 124857760,
+        "used": 124857760,
+        "available": 0
+      },
+      "code_large_object_space": {
+        "memorySize": 622592,
+        "committedMemory": 622592,
+        "capacity": 550304,
+        "used": 550304,
+        "available": 0
+      },
+      "new_large_object_space": {
+        "memorySize": 0,
+        "committedMemory": 0,
+        "capacity": 1047328,
+        "used": 0,
+        "available": 1047328
+      }
+    }
+  },
+  "resourceUsage": {
+    "userCpuSeconds": 694.265,
+    "kernelCpuSeconds": 483.343,
+    "cpuConsumptionPercent": 22.482,
+    "maxRss": 5191905280,
+    "pageFaults": {
+      "IORequired": 3503483,
+      "IONotRequired": 0
+    },
+    "fsActivity": {
+      "reads": 7444,
+      "writes": 127
+    }
+  },
+  "libuv": [
+  ],
+  "environmentVariables": {
+    "=C:": "C:\\laragon\\www\\uva\\wp-content\\themes\\uva-theme",
+    "ALLUSERSPROFILE": "C:\\ProgramData",
+    "ANDROID_HOME": "C:\\Android\\Sdk",
+    "APPDATA": "C:\\Users\\Hudson\\AppData\\Roaming",
+    "asl.log=Destination": "file",
+    "ChocolateyInstall": "C:\\ProgramData\\chocolatey",
+    "ChocolateyLastPathUpdate": "132416241834872415",
+    "CHROME_CRASHPAD_PIPE_NAME": "\\\\.\\pipe\\crashpad_3564_FMIDAIQFMDXBWJDL",
+    "CLASSPATH": ".;",
+    "COLORTERM": "truecolor",
+    "COMMONPROGRAMFILES": "C:\\Program Files\\Common Files",
+    "CommonProgramFiles(x86)": "C:\\Program Files (x86)\\Common Files",
+    "CommonProgramW6432": "C:\\Program Files\\Common Files",
+    "COMPUTERNAME": "DESKTOP-3UCUN0H",
+    "COMSPEC": "C:\\Windows\\system32\\cmd.exe",
+    "DriverData": "C:\\Windows\\System32\\Drivers\\DriverData",
+    "EXEPATH": "C:\\Program Files\\Git\\bin",
+    "FPS_BROWSER_APP_PROFILE_STRING": "Internet Explorer",
+    "FPS_BROWSER_USER_PROFILE_STRING": "Default",
+    "GIT_ASKPASS": "c:\\Program Files\\Microsoft VS Code\\resources\\app\\extensions\\git\\dist\\askpass.sh",
+    "HOME": "C:\\Users\\Hudson",
+    "HOMEDRIVE": "C:",
+    "HOMEPATH": "\\Users\\Hudson",
+    "INIT_CWD": "C:\\laragon\\www\\uva\\wp-content\\themes\\uva-theme",
+    "JAVA_HOME": "C:\\Program Files\\Java\\jdk1.8.0_211",
+    "LANG": "pt_BR.UTF-8",
+    "LiveConsolePath": "c:\\mtl-multisync\\Rewriters\\_msrgallwinner.zip\\",
+    "LOCALAPPDATA": "C:\\Users\\Hudson\\AppData\\Local",
+    "LOGONSERVER": "\\\\DESKTOP-3UCUN0H",
+    "MSYSTEM": "MINGW64",
+    "NODE": "C:\\Program Files\\nodejs\\node.exe",
+    "npm_config_argv": "{\"remain\":[],\"cooked\":[\"run\",\"dev\"],\"original\":[\"dev\"]}",
+    "npm_config_bin_links": "true",
+    "npm_config_ignore_optional": "",
+    "npm_config_ignore_scripts": "",
+    "npm_config_init_author_email": "hudsonholanda55@gmail.com",
+    "npm_config_init_author_name": "Hudson Holanda",
+    "npm_config_init_author_url": "https://lzhudson.github.io/",
+    "npm_config_init_license": "MIT",
+    "npm_config_init_version": "1.0.0",
+    "npm_config_registry": "https://registry.yarnpkg.com",
+    "npm_config_save_prefix": "^",
+    "npm_config_strict_ssl": "true",
+    "npm_config_user_agent": "yarn/1.22.4 npm/? node/v12.8.0 win32 x64",
+    "npm_config_version_commit_hooks": "true",
+    "npm_config_version_git_message": "v%s",
+    "npm_config_version_git_sign": "",
+    "npm_config_version_git_tag": "true",
+    "npm_config_version_tag_prefix": "v",
+    "npm_execpath": "C:\\Program Files (x86)\\Yarn\\bin\\yarn.js",
+    "npm_lifecycle_event": "dev",
+    "npm_lifecycle_script": "gulp dev",
+    "npm_node_execpath": "C:\\Program Files\\nodejs\\node.exe",
+    "npm_package_browserslist_0": "last 3 version",
+    "npm_package_browserslist_1": "> 2%",
+    "npm_package_browserslist_2": "IE 11",
+    "npm_package_dependencies_axios": "^0.21.1",
+    "npm_package_dependencies_chosen_js": "^1.8.7",
+    "npm_package_dependencies_jquery": "^3.6.0",
+    "npm_package_dependencies_normalize_scss": "^7.0.1",
+    "npm_package_dependencies_selectize": "^0.12.6",
+    "npm_package_dependencies_swiper": "^6.5.0",
+    "npm_package_dependencies__babel_plugin_proposal_object_rest_spread": "^7.13.8",
+    "npm_package_dependencies__babel_plugin_transform_async_to_generator": "^7.13.0",
+    "npm_package_dependencies__babel_plugin_transform_runtime": "^7.13.10",
+    "npm_package_dependencies__babel_runtime": "^7.13.10",
+    "npm_package_description": "Uva Theme",
+    "npm_package_devDependencies_autoprefixer": "^10.2.4",
+    "npm_package_devDependencies_babel_eslint": "^10.1.0",
+    "npm_package_devDependencies_babel_loader": "^8.2.2",
+    "npm_package_devDependencies_browser_sync": "^2.26.14",
+    "npm_package_devDependencies_del": "^6.0.0",
+    "npm_package_devDependencies_eslint": "^7.2.0",
+    "npm_package_devDependencies_eslint_config_airbnb_base": "^14.2.1",
+    "npm_package_devDependencies_eslint_config_prettier": "^8.1.0",
+    "npm_package_devDependencies_eslint_plugin_import": "^2.22.1",
+    "npm_package_devDependencies_eslint_plugin_jsx_a11y": "^6.4.1",
+    "npm_package_devDependencies_eslint_plugin_prettier": "^3.3.1",
+    "npm_package_devDependencies_eslint_plugin_react": "^7.22.0",
+    "npm_package_devDependencies_gulp": "^4.0.2",
+    "npm_package_devDependencies_gulp_clean_css": "^4.3.0",
+    "npm_package_devDependencies_gulp_if": "^3.0.0",
+    "npm_package_devDependencies_gulp_imagemin": "^7.1.0",
+    "npm_package_devDependencies_gulp_postcss": "^9.0.0",
+    "npm_package_devDependencies_gulp_sass": "^4.1.0",
+    "npm_package_devDependencies_gulp_sourcemaps": "^3.0.0",
+    "npm_package_devDependencies_gulp_zip": "^5.0.2",
+    "npm_package_devDependencies_postcss": "^8.2.6",
+    "npm_package_devDependencies_prettier": "^2.2.1",
+    "npm_package_devDependencies_vinyl_named": "^1.1.0",
+    "npm_package_devDependencies_webpack_stream": "^6.1.2",
+    "npm_package_devDependencies_yargs": "^16.2.0",
+    "npm_package_devDependencies__babel_core": "^7.13.8",
+    "npm_package_devDependencies__babel_preset_env": "^7.13.8",
+    "npm_package_devDependencies__babel_register": "^7.13.8",
+    "npm_package_devDependencies__wordpress_eslint_plugin": "^8.0.2",
+    "npm_package_license": "MIT",
+    "npm_package_main": "index.js",
+    "npm_package_name": "uva-theme",
+    "npm_package_private": "false",
+    "npm_package_readmeFilename": "README.md",
+    "npm_package_scripts_build=gulp build --prod": "true",
+    "npm_package_scripts_dev": "gulp dev",
+    "npm_package_scripts_lint": "eslint --ignore-path .gitignore",
+    "npm_package_version": "1.0.0",
+    "NUMBER_OF_PROCESSORS": "4",
+    "NVM_HOME": "C:\\Users\\Hudson\\AppData\\Roaming\\nvm",
+    "NVM_SYMLINK": "C:\\Program Files\\nodejs",
+    "OneDrive": "C:\\Users\\Hudson\\OneDrive",
+    "ORIGINAL_XDG_CURRENT_DESKTOP": "undefined",
+    "OS": "Windows_NT",
+    "PATH": "C:\\Users\\Hudson\\AppData\\Local\\Temp\\yarn--1617645303073-0.26603331115463114;C:\\laragon\\www\\uva\\wp-content\\themes\\uva-theme\\node_modules\\.bin;C:\\Users\\Hudson\\AppData\\Local\\Yarn\\Data\\link\\node_modules\\.bin;C:\\Program Files\\libexec\\lib\\node_modules\\npm\\bin\\node-gyp-bin;C:\\Program Files\\lib\\node_modules\\npm\\bin\\node-gyp-bin;C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\node-gyp-bin;C:\\Program Files\\Git\\mingw64\\bin;C:\\Program Files\\Git\\usr\\bin;C:\\Users\\Hudson\\bin;C:\\Python27;C:\\Python27\\Scripts;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0;C:\\Windows\\System32\\OpenSSH;C:\\ProgramData\\chocolatey\\bin;C:\\Program Files (x86)\\Yarn\\bin;C:\\Program Files\\Git\\cmd;C:\\Users\\Hudson\\AppData\\Roaming\\nvm;C:\\Program Files\\nodejs;C:\\Program Files\\Microsoft VS Code\\bin;C:\\Program Files\\Java\\jdk1.8.0_211\\bin;C:\\Program Files\\Docker\\Docker\\resources\\bin;C:\\ProgramData\\DockerDesktop\\version-bin;%USERPROFILE%\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\Hudson\\AppData\\Roaming\\npm;C:\\Users\\Hudson\\AppData\\Local\\Yarn\\bin;%NVM_HOME%;%NVM_SYMLINK%;%LiveConsolePath%;%ANDROID_HOME%\\emulator;%ANDROID_HOME%\\tools;%ANDROID_HOME%\\tools\\bin;%ANDROID_HOME%\\platform-tools;C:\\Users\\Hudson\\AppData\\Local\\hyper\\app-3.0.2\\resources\\bin",
+    "PATHEXT": ".COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JSE;.WSF;.WSH;.MSC",
+    "PLINK_PROTOCOL": "ssh",
+    "PROCESSOR_ARCHITECTURE": "AMD64",
+    "PROCESSOR_IDENTIFIER": "Intel64 Family 6 Model 142 Stepping 9, GenuineIntel",
+    "PROCESSOR_LEVEL": "6",
+    "PROCESSOR_REVISION": "8e09",
+    "ProgramData": "C:\\ProgramData",
+    "PROGRAMFILES": "C:\\Program Files",
+    "ProgramFiles(x86)": "C:\\Program Files (x86)",
+    "ProgramW6432": "C:\\Program Files",
+    "PROMPT": "$P$G",
+    "PSModulePath": "C:\\Program Files\\WindowsPowerShell\\Modules;C:\\Windows\\system32\\WindowsPowerShell\\v1.0\\Modules",
+    "PUBLIC": "C:\\Users\\Public",
+    "PWD": "/c/laragon/www/uva/wp-content/themes/uva-theme",
+    "SESSIONNAME": "Console",
+    "SHLVL": "2",
+    "SYSTEMDRIVE": "C:",
+    "SYSTEMROOT": "C:\\Windows",
+    "TEMP": "C:\\Users\\Hudson\\AppData\\Local\\Temp",
+    "TERM_PROGRAM": "vscode",
+    "TERM_PROGRAM_VERSION": "1.54.3",
+    "TMP": "C:\\Users\\Hudson\\AppData\\Local\\Temp",
+    "USERDOMAIN": "DESKTOP-3UCUN0H",
+    "USERDOMAIN_ROAMINGPROFILE": "DESKTOP-3UCUN0H",
+    "USERNAME": "Hudson",
+    "USERPROFILE": "C:\\Users\\Hudson",
+    "VSCODE_GIT_ASKPASS_MAIN": "c:\\Program Files\\Microsoft VS Code\\resources\\app\\extensions\\git\\dist\\askpass-main.js",
+    "VSCODE_GIT_ASKPASS_NODE": "C:\\Program Files\\Microsoft VS Code\\Code.exe",
+    "VSCODE_GIT_IPC_HANDLE": "\\\\.\\pipe\\vscode-git-90e24af94a-sock",
+    "WINDIR": "C:\\Windows",
+    "YARN_WRAP_OUTPUT": "false",
+    "_": "/usr/bin/winpty"
+  },
+  "sharedObjects": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "C:\\Windows\\SYSTEM32\\ntdll.dll",
+    "C:\\Windows\\System32\\KERNEL32.DLL",
+    "C:\\Windows\\System32\\KERNELBASE.dll",
+    "C:\\Windows\\System32\\WS2_32.dll",
+    "C:\\Windows\\System32\\RPCRT4.dll",
+    "C:\\Windows\\System32\\ADVAPI32.dll",
+    "C:\\Windows\\SYSTEM32\\dbghelp.dll",
+    "C:\\Windows\\System32\\msvcrt.dll",
+    "C:\\Windows\\System32\\ucrtbase.dll",
+    "C:\\Windows\\System32\\sechost.dll",
+    "C:\\Windows\\System32\\USER32.dll",
+    "C:\\Windows\\System32\\win32u.dll",
+    "C:\\Windows\\System32\\GDI32.dll",
+    "C:\\Windows\\System32\\gdi32full.dll",
+    "C:\\Windows\\System32\\msvcp_win.dll",
+    "C:\\Windows\\System32\\PSAPI.DLL",
+    "C:\\Windows\\System32\\CRYPT32.dll",
+    "C:\\Windows\\SYSTEM32\\IPHLPAPI.DLL",
+    "C:\\Windows\\SYSTEM32\\USERENV.dll",
+    "C:\\Windows\\System32\\bcrypt.dll",
+    "C:\\Windows\\SYSTEM32\\WINMM.dll",
+    "C:\\Windows\\System32\\IMM32.DLL",
+    "C:\\Windows\\SYSTEM32\\powrprof.dll",
+    "C:\\Windows\\SYSTEM32\\UMPDC.dll",
+    "C:\\Windows\\system32\\uxtheme.dll",
+    "C:\\Windows\\System32\\combase.dll",
+    "C:\\Windows\\system32\\mswsock.dll",
+    "C:\\Windows\\SYSTEM32\\kernel.appcore.dll",
+    "C:\\Windows\\System32\\bcryptprimitives.dll",
+    "\\\\?\\C:\\laragon\\www\\uva\\wp-content\\themes\\uva-theme\\node_modules\\node-sass\\vendor\\win32-x64-72\\binding.node",
+    "C:\\Windows\\SYSTEM32\\CRYPTBASE.DLL",
+    "C:\\Windows\\System32\\NSI.dll",
+    "C:\\Windows\\SYSTEM32\\dhcpcsvc6.DLL",
+    "C:\\Windows\\SYSTEM32\\dhcpcsvc.DLL",
+    "C:\\Windows\\SYSTEM32\\DNSAPI.dll",
+    "C:\\Windows\\system32\\napinsp.dll",
+    "C:\\Windows\\system32\\pnrpnsp.dll",
+    "C:\\Windows\\system32\\wshbth.dll",
+    "C:\\Windows\\system32\\NLAapi.dll",
+    "C:\\Windows\\System32\\winrnr.dll",
+    "C:\\Program Files\\Bonjour\\mdnsNSP.dll",
+    "C:\\Windows\\System32\\rasadhlp.dll",
+    "C:\\Windows\\System32\\fwpuclnt.dll"
+  ]
+}

@@ -1,0 +1,530 @@
+#divNOME_COMPLETO {
+    padding: 0!important;
+}
+.wc-button-anim {
+ display:none
+}
+
+#callpageWrapper {
+    display: none!important;
+}
+
+.page-medicina .selective-process__content .simulator .botaoenviar a {
+    margin-top: 15px;
+}
+
+.course-documents__accordion .accordion__title {
+    color: #fff!important;
+}
+.course-documents__accordion.active .accordion__title::after {
+    border: none!important;
+}
+
+.news--banner .item--two .container .content a {
+    margin-top: 10px!important;
+}
+.news--banner .item--three .container .content a {
+    margin-top: 10px!important;
+}
+.news--banner .item--four .container .content a {
+    margin-top: 10px!important;
+}
+.swiper-button-disabled {
+    display: none!important;
+}
+
+.adopt-bar-center.svelte-8q9u6u.svelte-8q9u6u {
+	bottom: 150px!important;
+}
+
+.maker__certification .certification__image {
+    height: 215px!important;
+    width: 150px!important;
+}
+
+.maker__text img {
+    width: 300px!important;
+    height: 170px!important;
+}
+
+.sliders__slide__media {
+    top:20px!important;
+}
+
+@media (min-width: 900px) {
+    .maker__certification .certification__text {
+        padding-top: 15px!important;
+    }
+    
+}
+
+.more-events__item::after {
+    width: 70px!important;
+}
+
+div.modal-video {
+    top: 43%!important;
+    max-width: 1100px!important;
+}
+
+.gtranslate_wrapper {
+    display: flex!important;
+}
+
+.sliders .swiper-pagination2 {
+    margin-top: -20px!important;
+}
+
+.header__actions a {
+    width: 70%!important;
+}
+
+.wc-button-1 {
+    background-image: url(https://i.imgur.com/ZrplXra.png)!important;
+    opacity: 1!important;
+}
+
+
+@media (max-width: 768px) {
+    .adopt-c-blcsFr {
+        margin-bottom: 55px!important;
+    }
+}
+
+.jquery-modal.blocker {
+    z-index: 9999999999!important;
+}
+
+span.select2-dropdown {
+    z-index: 99999999999 !important;
+}
+
+.section-depoiments .depoiments__infos .depoiments__content--img img {
+    max-width: 240px!important;
+    max-height: 274px!important; 
+}
+
+#desconto > h1 > span {
+    display: block !important;
+    font-weight: 300;
+}
+
+#desconto > h1 > span > strong {
+    font-weight: 400;
+}
+
+.intro__content {
+    background: transparent!important;
+}
+
+body > main > section.campus.mt-0 > div.campus__wrapper > div.tabs-video > span {
+    display: none !important;
+}
+
+@media (max-width: 900px) {
+    .boxes__grid.box__med-header {
+        margin: 10px;
+        margin-left: 0px !important;
+    }
+    .menu__doubt {
+        padding-left: 0 !important;
+    }
+}
+
+@media (min-width: 900px) and ( max-width: 1275px ){
+    body > header > div > div > div.header__menu > div:nth-child(2) > div > div.menu__doubt > div.boxes__grid.box__med-header {
+        transform: scale(0.7);
+        margin-left: -63px;
+        margin-top: -30px;
+        display: inline-block;
+    }
+    body > header > div > div > div.header__menu > div:nth-child(2) > div > div.menu__doubt > div:nth-child(2) {
+        display: inline-block;
+        margin-left: -90px;
+        transform: translateY(-26px) scale(0.74);
+    }
+}
+
+h3.valor_medicina {
+    font-size: 1.4em !important;
+}
+
+
+.tradition .infos__content--green .title {
+    line-height: normal!important;
+    font-size: 2.75rem!important;
+}
+
+.tradition .infos__content--green .paragraph {
+    font-size: 1rem!important;
+}
+
+@media (min-width: 900px) {
+    .tradition .infos__content--yellow .wrapper-info {
+        min-height: 272px!important;
+    }
+
+    .tradition .infos__content--green {
+        min-height: 272px!important;
+    }
+
+    .campus__wrapper {
+        margin-top: -100px!important;
+    }
+} 
+
+.points .swiper-button-next, .points .swiper-button-prev {
+    filter: none!important;
+    -webkit-filter: none!important;
+}
+
+.tradition .points {
+    left: 95%!important;
+}
+
+@media (min-width: 900px) AND (max-with: 1070px){
+    .courses__list .list__course .course__info .info__title {
+font-size: 1em !important;
+}
+}
+
+
+@media (max-width: 900px) {
+    .courses__list .list__course .course__label {
+      padding: 7px 84px 5px;
+      margin: 0 auto;
+    }
+    .course__header {
+        padding-right: 0 !important;
+    }
+    .status__content {
+        margin-left: 0 !important;
+    }
+  }
+  
+  @media(max-width: 900px){
+    .left.swiper-button-prev {
+        transform: translateY(75px);
+    }
+    .right.swiper-button-next {
+        transform: translateY(75px);
+    }
+}
+
+button.btn.btn-primary.btn-outroConcurso {
+    width: 310px !important;
+    transform: translateX(-150px);
+}
+
+@media (max-width: 991px) {
+    button.btn.btn-primary.btn-outroConcurso {
+        width: 310px !important;
+        transform: translateX(0);
+        margin-top: 15px;
+    }
+}
+
+@media (min-width: 991px){
+
+    .happens-in-uva__content-right__last-noticies-list__post__content {
+        max-height: 100px;
+        transform: translateY(80px);
+    }
+    
+    .happens-in-uva__content-right__last-noticies-list__post__content__title {
+        font-size: 20px;
+        margin-bottom: 5px;
+        margin-top: -85px;
+    }
+    
+    .happens-in-uva__content-right__last-noticies-list__post__content__link {
+        padding-bottom: 20px;
+        font-size: 0.7em;
+    }
+    
+    .happens-in-uva__content-right__last-noticies-list__post__content__link::after {
+        transform: rotate(45deg) scale(0.6) translate(5px, 2px) !important;
+    }
+    
+    }
+
+    [overlay-linear]::after, [overlay-linear]::before, [overlay]::before {
+        top:0!important;
+    }
+
+    .happens-in-uva__content-right__last-noticies-list__post{
+        width: 440px;
+    }
+
+
+    .banner__breadcrumb {
+        display: none!important;
+    }
+
+    .rll-youtube-player {
+        height: 0!important;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .page-medicina .campus__banner .thumbnail {
+        z-index: 99999;
+    }
+
+
+    
+    .mfp-bg.mfp-ready {
+        z-index: 9999999;
+    }
+    
+    .mfp-wrap.mfp-auto-cursor.mfp-ready {
+        z-index: 9999999;
+    }
+
+
+
+
+
+
+
+    @media (min-width: 900px){}
+        .rll-youtube-player {
+            grid-column-start: 1;
+            margin-top: 0;
+            margin-bottom: 200px;
+            padding-bottom: 46.5%!important;
+        }
+
+        iframe.lazyloaded {
+            grid-column-start: 1;
+            margin-top: 20px;
+        }
+
+
+.cta-collab {
+    display: none!important;
+} 
+
+.video-cover {
+    z-index: 99!important;
+    margin-top: -3px!important;
+} 
+
+@media (min-width: 900px) {
+    .page-medicina .know__content img {
+        height: 100%;
+        margin-bottom: 0;
+    }
+}
+
+.know__content__wrapper {
+    margin-top: 46px; 
+}
+
+.header.fixed .header__logo img {
+    width: 130px;
+    max-width: 125px;
+    height: 34px;
+    max-height: 35px;
+    margin-top: 5px;
+}
+
+#hs-banner-parent {
+    --hs-banner-inset: auto 50% 10px!important;
+}
+
+#hs-eu-cookie-confirmation #hs-eu-cookie-confirmation-inner {
+    padding: 1.5em!important;
+}
+
+
+@media (max-width: 1680px) {
+    .graduation__introduction {
+        margin-left: 200px!important;
+        margin-right: 200px!important;
+    }
+
+    .intro__content {
+        padding: 25px 75px 54px 11.3%!important;
+    }
+}
+
+
+.simulator__sucess .sucess__wrapper .botaoenviar a{
+    margin: -14px;
+    margin-left: auto;
+}
+
+.box-formulario-child {
+    margin-top: 20px;
+}
+
+.depoimentos-item-user-content-1 {
+    max-height: 25px;
+}
+
+@media (max-width: 1680px) {
+    .section-duvidas__title .title {
+        font-size: 1.75rem;
+    }
+
+    .section-duvidas__title .circle-title--pink:before {
+        width: 25px;
+        height: 25px;
+    }
+
+    .graduation__introduction__column {
+        width: 63%;
+    }
+}
+
+div.modal--pink {
+padding: 82px 22px;
+}
+
+#inscri-header {
+    margin-top: 45px;
+}
+
+.section-duvidas__title .title {
+    font-size: 3rem;
+    line-height: 50px;
+    max-width: 765px;
+}
+
+@media (min-width: 900px) {
+    .circle-title:before {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+@media (max-width: 900px) {
+    #menuinscdisplay {
+        margin-top: -115px;
+        margin-left: 0;
+    }
+}
+
+.our-network__content-right__posts-list__post__image {
+    margin-right: 1.25rem;
+    width: 156px;
+    height: 85px;
+}
+
+
+
+  
+  @media (max-width: 900px) {
+    .page-medicina .sliders__slide__content__description, .page-medicina .sliders__slide__content__link {
+        font-size: 15px;
+        margin-top: 7px;
+    }
+}
+
+
+@media (max-width: 1680px) {
+    .graduation__introduction {
+        margin-top: -30px !important;
+    }
+}
+
+@media (min-width: 900px) {
+    .our-network, .section-duvidas {
+        margin-top: 150px;
+    }
+}
+.happens-in-uva__content-right__last-noticies-list {
+    z-index: 9999;
+    margin-top: 175px !important;
+    left: -3%;
+}
+
+ /* Home UVA*/
+
+  .happens-in-uva__content-right__event-list__item__date{
+    background-color: #FFD000 !important;
+    color: #004B78 !important;
+  }
+
+  .happens-in-uva__content-right__event-list__item__content{
+    background: #004B78;
+    background: #004B78;
+    padding: 10px 9px 0px;
+    margin-right: -48px;
+    margin-left: 0px;
+    flex: 1;
+  }
+/*
+  .happens-in-uva__content-right__event-list__item{
+    margin-bottom: -22px;
+  }
+*/
+  .happens-in-uva__content-right{
+    background-color: #fff;
+  }
+  
+/*
+  .our-network__content-left__header__title.circle-title--yellow {
+      margin-left: 3rem;
+      font-size: 51px;
+      margin-top: -410px;
+      z-index: 50;
+    }
+*/
+    
+.our-network__content-left__header__socials__list{
+    margin-top: -23px;
+    margin-left: -590px;
+}
+/*
+.our-network__content-left__header__socials__text{
+    margin-top: -202px !important;
+    margin-left: -586px !important;
+    font-size: 27px;
+  }
+*/
+  .our-network__content-right__posts-list__post{
+    display: flex !important;
+    flex-direction: column;
+  }
+  .our-network__content-right__posts-list{
+    margin-top: 4.15rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 49px;
+    align-items: center;
+  }
+  .our-network__content-right__title{
+    margin-top: -233px;
+  }
+  .our-network__content-right__posts-list__post__content__short-description{
+    color: #1E4B78 !important;
+    font-size: 13px;
+    margin-bottom: 26px;
+  }
+
+  @media (max-width: 900px) {
+    .happens-in-uva__content-right__event-list__title {
+        margin-bottom: 45px;
+        margin-top: 109px;
+        margin-right: 338px;
+    }
+
+    .our-network__content-right__title {
+        margin-top: 17.375rem;
+    }
+}
+
+@media (max-width: 800px) {
+    .graduation__introduction {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+    .graduation__introduction__column {
+        width: 100%!important;
+    }
+}
+  
+  /* Final Home UVA*/
