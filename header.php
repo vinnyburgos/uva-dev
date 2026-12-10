@@ -86,7 +86,6 @@ $externalSite = $isTestEnvironment ? "https://hsrvwww5.uva.br/" : "https://www5.
 </script>
 
 
-
 </head>
 
 <script>

@@ -31,6 +31,43 @@
       </div>
 
       <div class="courses__filters">
+        <?php
+        /*
+         * Monta o relacionamento entre os filtros a partir da tabela de cache:
+         * Tipo de programa -> Campi/Polos -> Modalidades
+         */
+        $filterCombos = $wpdb->get_results(
+          'SELECT DISTINCT TypeProgramCategoryId, CampiPoloId, ModalityCategoryId FROM ' . $wpdb->prefix . 'uva_courses_filter_cache'
+        );
+
+        $campiByTypeProgram = array();
+        $modalitiesByCampi  = array();
+
+        foreach ($filterCombos as $combo) {
+          $typeProgramId = (string) $combo->TypeProgramCategoryId;
+          $campiPoloId   = (string) $combo->CampiPoloId;
+          $modalityId    = (string) $combo->ModalityCategoryId;
+
+          if ($typeProgramId !== '' && $campiPoloId !== '') {
+            if (! isset($campiByTypeProgram[$typeProgramId])) {
+              $campiByTypeProgram[$typeProgramId] = array();
+            }
+            if (! in_array($campiPoloId, $campiByTypeProgram[$typeProgramId], true)) {
+              $campiByTypeProgram[$typeProgramId][] = $campiPoloId;
+            }
+          }
+
+          if ($campiPoloId !== '' && $modalityId !== '') {
+            if (! isset($modalitiesByCampi[$campiPoloId])) {
+              $modalitiesByCampi[$campiPoloId] = array();
+            }
+            if (! in_array($modalityId, $modalitiesByCampi[$campiPoloId], true)) {
+              $modalitiesByCampi[$campiPoloId][] = $modalityId;
+            }
+          }
+        }
+        ?>
+
         <div class="courses__filter courses__filter--search">
           <div class="filter__input filter__input--search">
             <input type="text" id="courses-search" placeholder="Buscando o curso que deseja" />
@@ -115,6 +152,119 @@
 
   </div>
 
+  <script>
+    window.uvaCoursesFilterDeps = {
+      campiByTypeProgram: <?php echo wp_json_encode($campiByTypeProgram); ?>,
+      modalitiesByCampi: <?php echo wp_json_encode($modalitiesByCampi); ?>
+    };
+  </script>
 
+  <script>
+    (function () {
+      var deps = window.uvaCoursesFilterDeps || {};
+      var campiByTypeProgram = deps.campiByTypeProgram || {};
+      var modalitiesByCampi = deps.modalitiesByCampi || {};
+
+      var typeProgramSelect = document.querySelector('.filter__input__type-program');
+      var campiPoloSelect = document.querySelector('.filter__input__campi-polo');
+      var modalitySelect = document.querySelector('.filter__input__modality');
+
+      if (!typeProgramSelect || !campiPoloSelect || !modalitySelect) {
+        return;
+      }
+
+      /**
+       * Guarda o HTML original de cada option (para poder remontar os selects)
+       * e a ordem original dos itens.
+       */
+      function snapshot(select) {
+        var placeholders = [];
+        var options = [];
+        var map = {};
+
+        Array.prototype.forEach.call(select.options, function (option) {
+          if (option.value === '') {
+            placeholders.push(option.outerHTML);
+            return;
+          }
+
+          options.push({ id: option.value, html: option.outerHTML });
+          map[option.value] = option.outerHTML;
+        });
+
+        return {
+          select: select,
+          placeholders: placeholders,
+          options: options,
+          map: map
+        };
+      }
+
+      /**
+       * Repopula o select. Se `ids` for null, mantém todas as opções originais.
+       */
+      function applyOptions(selectSnapshot, ids) {
+        var select = selectSnapshot.select;
+        var currentValue = select.value;
+        var allowed = {};
+
+        var html = selectSnapshot.placeholders.join('');
+
+        if (ids === null) {
+          selectSnapshot.options.forEach(function (item) {
+            allowed[item.id] = true;
+            html += item.html;
+          });
+        } else {
+          ids.forEach(function (id) {
+            id = String(id);
+            if (selectSnapshot.map[id]) {
+              allowed[id] = true;
+            }
+          });
+
+          // Preserva a ordem original das opções
+          selectSnapshot.options.forEach(function (item) {
+            if (allowed[item.id]) {
+              html += item.html;
+            }
+          });
+        }
+
+        select.innerHTML = html;
+        select.value = allowed[currentValue] ? currentValue : '';
+
+        return select.value !== currentValue;
+      }
+
+      var campiSnapshot = snapshot(campiPoloSelect);
+      var modalitySnapshot = snapshot(modalitySelect);
+
+      function refreshModalities() {
+        var campiValue = campiPoloSelect.value;
+        var ids = campiValue && modalitiesByCampi[campiValue] ? modalitiesByCampi[campiValue] : null;
+
+        var changed = applyOptions(modalitySnapshot, ids);
+
+        if (changed) {
+          modalitySelect.dispatchEvent(new Event('change', { bubbles: true }));
+        }
+      }
+
+      function refreshCampi() {
+        var typeValue = typeProgramSelect.value;
+        var ids = typeValue && campiByTypeProgram[typeValue] ? campiByTypeProgram[typeValue] : null;
+
+        applyOptions(campiSnapshot, ids);
+        refreshModalities();
+      }
+
+      typeProgramSelect.addEventListener('change', refreshCampi);
+      campiPoloSelect.addEventListener('change', refreshModalities);
+
+      // Estado inicial (ex.: filtros vindos da URL)
+      refreshCampi();
+    })();
+  </script>
 
 </section>
