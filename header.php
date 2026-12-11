@@ -68,7 +68,7 @@ $externalSite = $isTestEnvironment ? "https://hsrvwww5.uva.br/" : "https://www5.
   </script>
   
   
-  <script>
+<!--   <script>
     (function () {
       function sumirLyceum() {
         var nos = document.querySelectorAll('a[href*="sis.lyceum.com.br"], form[action*="sis.lyceum.com.br"]');
@@ -83,7 +83,7 @@ $externalSite = $isTestEnvironment ? "https://hsrvwww5.uva.br/" : "https://www5.
         sumirLyceum();
       }
     })();
-</script>
+</script> -->
 
 
 
