@@ -1,10 +1,10 @@
 <?php
 global $isTestEnvironment;
-// $lyceymURL = $isTestEnvironment
-//     ? "https://ambiente-hep3.lyceum.com.br/processo-seletivo/cadastro"
-//     : "https://sis.lyceum.com.br/processo-seletivo/cadastro";
+$lyceymURL = $isTestEnvironment
+    ? "https://ambiente-hep3.lyceum.com.br/processo-seletivo/cadastro"
+    : "https://sis.lyceum.com.br/processo-seletivo/cadastro";
 $pathToSrc = get_template_directory_uri() . '/dist/';
-// $aislanURL = "https://sis.lyceum.com.br/processo-seletivo/cadastro";
+$aislanURL = "https://sis.lyceum.com.br/processo-seletivo/cadastro";
 ?>
 
 <style>
