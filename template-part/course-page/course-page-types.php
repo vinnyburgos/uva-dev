@@ -173,7 +173,7 @@
   }
 
     @media (max-width: 450px) {
-	.course-intro__banner {
+  .course-intro__banner {
         padding: 0px 32px !important;
     }
     .course-tabs__nav {
@@ -188,12 +188,12 @@
     .preco-valor {
         font-size: 34px !important;
     }
-	p.course-intro__status {
-    	top: 8px;
+  p.course-intro__status {
+      top: 8px;
     }
-	span.course-intro__label {
-    	line-height: 6px;
-	}
+  span.course-intro__label {
+      line-height: 6px;
+  }
 </style>
 
 <script>
@@ -228,9 +228,15 @@
     return !!document.querySelector(`[id^="${prefix}"]`);
   }
 
+  function modalityExists(key, prefix) {
+    const hasPrice = elementExistsWithPrefix(prefix);
+    const hasWaitlist = !!document.querySelector(`[data-course-waitlist="${key}"]`);
+    return hasPrice || hasWaitlist;
+  }
+
   // Hide buttons for missing course types
   for (const [key, prefix] of Object.entries(coursePrefixes)) {
-    const exists = elementExistsWithPrefix(prefix);
+    const exists = modalityExists(key, prefix);
     const btn = buttons[key];
     if (!exists && btn) {
       btn.style.display = 'none';
@@ -241,9 +247,9 @@
 
   // Hide box if no course divs exist
   const hasAnyCourse =
-    elementExistsWithPrefix(coursePrefixes.gp) ||
-    elementExistsWithPrefix(coursePrefixes.ead) ||
-    elementExistsWithPrefix(coursePrefixes.gsp);
+    modalityExists('gp', coursePrefixes.gp) ||
+    modalityExists('ead', coursePrefixes.ead) ||
+    modalityExists('gsp', coursePrefixes.gsp);
 
   if (!hasAnyCourse) {
     const box = document.getElementById('box-branco-course-tab');
@@ -303,9 +309,9 @@ if (cat && keyFromUrl) {
 
 // Caso não tenha ?cat e a presencial não exista, ativa a primeira disponível
 if (!activated) {
-  const presentialExists = elementExistsWithPrefix(coursePrefixes.gp);
-  const eadExists = elementExistsWithPrefix(coursePrefixes.ead);
-  const gspExists = elementExistsWithPrefix(coursePrefixes.gsp);
+  const presentialExists = modalityExists('gp', coursePrefixes.gp);
+  const eadExists = modalityExists('ead', coursePrefixes.ead);
+  const gspExists = modalityExists('gsp', coursePrefixes.gsp);
 
   if (!presentialExists) {
     // Prioriza EAD, senão GSP
@@ -404,9 +410,9 @@ window.addEventListener('load', function () {
                 containerP.innerHTML = "R$49 no 1° mês e";
             }
 
-            // 2. Adicionar o "12 X" ao valor principal
-            if (precoValor && !precoValor.innerText.includes("12 X")) {
-                precoValor.innerText = "12 X " + precoValor.innerText;
+            // 2. Adicionar o "15 X" ao valor principal
+            if (precoValor && !precoValor.innerText.includes("15 X")) {
+                precoValor.innerText = "15 X " + precoValor.innerText;
             }
 
             // 3. Alterar o sufixo "/mês"

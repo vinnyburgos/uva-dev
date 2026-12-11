@@ -52,7 +52,7 @@ function themeStyle() {
       wp_enqueue_script('validadores', get_template_directory_uri() . '/simulador/tradicional/lib/validadores.js', array(), '1.0.4', true );
   }
 
-	if(strpos($template, 'page-graduacao.php') !== false){
+  if(strpos($template, 'page-graduacao.php') !== false){
       wp_enqueue_script('jqueryvalidate', get_template_directory_uri() . '/simulador/tradicional/lib/jquery.validate.js', null, null, true);
       wp_enqueue_script('func', get_template_directory_uri() . '/simulador/tradicional/lib/functions.js', array(), '1.0.2', true );
       wp_enqueue_script('script1', get_template_directory_uri() . '/simulador/tradicional/js/script1.js', array(), '1.4.8', true );
@@ -425,7 +425,7 @@ function master_filter_ajax() {
       $customQuery = array(
         'relation' => 'AND'
       );
-	  array_push($customQuery, array(
+    array_push($customQuery, array(
         'key' => 'campos_do_curso_curso_ativo',
         'value' => '1',
         'compare' => '=='
@@ -1049,6 +1049,83 @@ ini_set('error_reporting', E_ALL );
 
 
 require_once get_theme_file_path('template-part/template/template-pos-graduacao-e-mba.php');
+
+
+if ( ! function_exists( 'uj_load_financiamento_bolsa_acf' ) ) {
+  /**
+   * Puxa do template "financiamento-bolsa.php" apenas o bloco de registro dos
+   * campos do ACF (que fica no final daquele arquivo).
+   *
+   * Antes de incluir, define $GLOBALS['financiamento_bolsa_acf_only'] = true,
+   * e assim o corpo do template (get_header(), HTML, get_footer()) é ignorado —
+   * só a função financiamento_bolsa_acf_fields() é carregada e executada.
+   * Logo depois a flag é desligada, porque o WordPress inclui esse mesmo arquivo
+   * de novo (para renderizar a página) e aí o corpo precisa rodar.
+   */
+  function uj_load_financiamento_bolsa_acf() {
+    if ( ! function_exists( 'acf_add_local_field_group' ) ) {
+      return;
+    }
+
+    $candidates = array(
+      get_stylesheet_directory() . '/financiamento-bolsa.php',
+      get_template_directory() . '/financiamento-bolsa.php',
+    );
+
+    foreach ( $candidates as $template ) {
+      if ( is_readable( $template ) ) {
+        // Avisa o template para NÃO renderizar o corpo, só o bloco ACF do final.
+        $GLOBALS['financiamento_bolsa_acf_only'] = true;
+
+        include $template;
+
+        // Libera o template: o WordPress vai incluir este mesmo arquivo de novo
+        // para renderizar a página e aí o corpo precisa rodar normalmente.
+        $GLOBALS['financiamento_bolsa_acf_only'] = false;
+        break;
+      }
+    }
+
+    if ( function_exists( 'financiamento_bolsa_acf_fields' ) ) {
+      financiamento_bolsa_acf_fields();
+    }
+  }
+}
+
+add_action( 'acf/init', 'uj_load_financiamento_bolsa_acf' );
+
+
+/**
+ * Ajuste no admin: a barra inferior do editor de blocos
+ * (.admin-ui-navigable-region.interface-interface-skeleton__footer) estava
+ * se sobrepondo ao conteúdo da página. Limitamos a altura dela a 3px.
+ */
+add_action( 'admin_head', function () {
+  ?>
+  <style id="uj-admin-editor-footer-fix">
+    .admin-ui-navigable-region.interface-interface-skeleton__footer,
+    .interface-interface-skeleton__footer {
+      display: none !important;
+      height: 30px !important;
+      max-height: 30px !important;
+      min-height: 30px !important;
+      max-block-size: 3px !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      overflow: hidden !important;
+      border: 0 !important;
+      box-shadow: none !important;
+      background: transparent !important;
+    }
+
+    /* Qualquer barra interna do footer não deve empurrar/sobrepor o conteúdo */
+    .interface-interface-skeleton__footer > * {
+      max-height: 3px !important;
+      overflow: hidden !important;
+    }
+  </style>
+  <?php
+} );
 
 
 /* Desativando Schema Customizado de Cursos
