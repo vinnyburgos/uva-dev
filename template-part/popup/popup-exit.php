@@ -52,9 +52,9 @@
       </a>
 
       <p class="uvapop__legal">
-        *Confira condições e exceções em <a href="https://uva.br/regulamentos" target="_blank" rel="noopener noreferrer">Regulamentos | UVA</a>.<br>
+        *Confira os regulamentos dos descontos das campanhas da UVA, editais, termos e outras informações em <a href="https://uva.br/regulamentos/" target="_blank" rel="noopener noreferrer">Regulamentos | UVA</a>.<br>
         **O cupom não é válido para candidatos que já possuem inscrição nem para o curso de Medicina.<br>
-        *Cupom válido de 15/12 até 27/12. Desconto de 5% aplicado exclusivamente à primeira parcela.
+        *Cupom válido de 15/12 até 28/12. Desconto de 5% aplicado exclusivamente à primeira parcela.
       </p>
 
     </div>
