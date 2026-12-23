@@ -1094,6 +1094,19 @@ if ( ! function_exists( 'uj_load_financiamento_bolsa_acf' ) ) {
 
 add_action( 'acf/init', 'uj_load_financiamento_bolsa_acf' );
 
+/**
+ * Universidade IA UVA
+ * Importa o grupo de campos para o plugin ACF (banco do WordPress),
+ * para o grupo aparecer em ACF > Grupos de campos e poder ser editado
+ * pelos usuários no painel.
+ *
+ * Inclua este arquivo AQUI, logo abaixo do bloco da página Financiamento e Bolsa.
+ */
+$uia_acf_loader = get_template_directory() . '/inc/universidade-ia-acf.php';
+if ( is_readable( $uia_acf_loader ) ) {
+  require_once $uia_acf_loader;
+}
+
 
 /**
  * Ajuste no admin: a barra inferior do editor de blocos
