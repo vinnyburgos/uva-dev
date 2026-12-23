@@ -1,8 +1,9 @@
 :root {
-  --uvapop-blue: #0a3274;
-  --uvapop-yellow: #ffcc00;
-  --uvapop-green: #8ce813;
-  --uvapop-ink: #004875;
+  --uvapop-green: #398f46;
+  --uvapop-green-deep: #2f7539;
+  --uvapop-green-bar: #276230;
+  --uvapop-green-bar-end: #1b4321;
+  --uvapop-yellow: #fac700;
   --uvapop-white: #ffffff;
   --uvapop-font: "futura-pt", "Futura PT", Futura, Arial, Helvetica, sans-serif;
 }
@@ -31,24 +32,27 @@
 
 .uvapop__dialog {
   position: relative;
-  width: min(640px, calc(100vw - 32px));
+  width: min(620px, calc(100vw - 32px));
   max-height: calc(100vh - 32px);
-  padding: 46px 42px 26px;
+  padding: 38px 26px 22px;
   overflow: auto;
-  background: var(--uvapop-blue);
-  border-radius: 8px;
+  background-color: var(--uvapop-green);
+  background-size: 28px 28px;
+  background-position: 0 0, 0 14px, 14px -14px, -14px 0;
+  border-radius: 10px;
   outline: none;
   color: var(--uvapop-white);
   font-family: var(--uvapop-font);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.35);
 }
 
 .uvapop__close {
   position: absolute;
-  top: 14px;
-  right: 14px;
-  z-index: 2;
-  width: 32px;
-  height: 32px;
+  top: 8px;
+  right: 8px;
+  z-index: 4;
+  width: 30px;
+  height: 30px;
   padding: 0;
   border: 0;
   border-radius: 50%;
@@ -73,80 +77,146 @@
 }
 
 .uvapop__frame {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
+  padding: 48px 24px 20px;
+  border: 2px solid var(--uvapop-white);
+  border-radius: 28px;
   text-align: center;
 }
 
-.uvapop__title {
+.uvapop__brand {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 16px;
+  background-color: var(--uvapop-green);
+  transform: translate(-50%, -50%);
+}
+
+.uvapop__logo {
+  display: block;
+  width: 108px;
+  height: auto;
+}
+
+.uvapop__hero {
+  position: relative;
   width: 100%;
-  margin: 0 0 18px;
-  padding: 12px 16px 14px;
-  border: 3px solid var(--uvapop-yellow);
-  border-radius: 12px;
+  margin: 4px 0 24px;
+}
+
+.uvapop__campaign {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  margin: 0 0 -20px;
   color: var(--uvapop-yellow);
   font-family: var(--uvapop-font);
-  font-size: 23px;
+  font-size: clamp(132px, 28vw, 196px);
   font-weight: 800;
-  line-height: 1.05;
-  letter-spacing: -0.4px;
-  text-transform: uppercase;
+  line-height: 0.82;
+  letter-spacing: -0.14em !important;
+  text-align: center;
 }
 
-.uvapop__kicker,
-.uvapop__offer-label,
-.uvapop__discount {
-  margin: 0;
-  color: var(--uvapop-white);
-  font-family: var(--uvapop-font);
-  font-weight: 700;
-  line-height: 1.15;
-  text-transform: uppercase;
-}
-
-.uvapop__kicker {
-  margin-bottom: 18px;
-  font-size: 16px;
-  letter-spacing: 1.4px;
-}
-
-.uvapop__offer-label {
-  font-size: 15px;
-  letter-spacing: 2.2px;
-}
-
-.uvapop__price {
-  margin: 4px 0 8px;
-  color: var(--uvapop-white);
-  font-family: var(--uvapop-font);
-  font-size: 64px;
-  font-weight: 800;
-  line-height: 0.9;
-  letter-spacing: -1.5px;
-  text-transform: uppercase;
-}
-
-.uvapop__discount {
-  margin-bottom: 18px;
-  font-size: 13px;
-  letter-spacing: 0.6px;
-}
-
-.uvapop__coupon {
+.uvapop__offer {
   position: relative;
-  width: min(100%, 390px);
-  min-height: 96px;
-  margin: 0 0 18px;
-  padding: 14px 28px 12px;
+  z-index: 2;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  border: 1.5px dashed rgba(255, 255, 255, 0.92);
-  border-radius: 12px;
-  background: transparent;
+  width: 100%;
+  margin: 0;
+  padding: 28px 22px 24px;
+  border-radius: 36px;
+  background: linear-gradient(90deg, #2e7540 0%, var(--uvapop-green-bar) 48%, var(--uvapop-green-bar-end) 100%);
+}
+
+.uvapop__offer-label,
+.uvapop__discount,
+.uvapop__title {
+  margin: 0;
   color: var(--uvapop-white);
+  font-family: var(--uvapop-font);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.uvapop__offer-label {
+  font-size: 16px;
+  line-height: 1.15;
+  letter-spacing: 0.4px;
+}
+
+.uvapop__price {
+  margin: 6px 0 0;
+  color: var(--uvapop-yellow);
+  font-family: var(--uvapop-font);
+  font-size: clamp(36px, 7.4vw, 52px);
+  font-weight: 800;
+  line-height: 0.88;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.uvapop__price span {
+  margin-left: 2px;
+  color: var(--uvapop-white);
+  font-size: 0.34em;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.uvapop__title {
+  margin: 0 0 12px;
+  font-size: clamp(18px, 3.6vw, 23px);
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: 0.3px;
+}
+
+.uvapop__sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.uvapop__discount {
+  max-width: 460px;
+  margin: 0 0 14px;
+  font-family: var(--uvapop-font);
+  font-size: 15px;
+  line-height: 1.25;
+  letter-spacing: 0.4px;
+}
+
+.uvapop__coupon {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  width: min(100%, 340px);
+  min-height: 78px;
+  margin: 0 0 14px;
+  padding: 0;
+  border: 2px dashed rgba(27, 67, 33, 0.8);
+  border-radius: 12px;
+  background: var(--uvapop-yellow);
+  color: #1b4321;
   font-family: var(--uvapop-font);
   cursor: pointer;
   appearance: none;
@@ -158,85 +228,108 @@
   content: "";
   position: absolute;
   top: 50%;
+  z-index: 2;
   width: 18px;
   height: 18px;
-  margin-top: -9px;
   border-radius: 50%;
-  background: var(--uvapop-blue);
+  background: var(--uvapop-green);
+  transform: translateY(-50%);
 }
 
 .uvapop__coupon::before {
-  left: -10px;
+  left: -9px;
 }
 
 .uvapop__coupon::after {
-  right: -10px;
+  right: -9px;
 }
 
-.uvapop__coupon:hover {
-  filter: brightness(1.08);
-}
-
-.uvapop__coupon-title,
-.uvapop__coupon-feedback {
+.uvapop__coupon-body {
   display: flex;
+  flex: 1;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 10px;
-  color: var(--uvapop-white);
-  font-size: 13px;
+  padding: 12px 18px;
+  text-align: center;
+}
+
+.uvapop__coupon-title {
+  color: #1b4321;
+  font-size: 12px;
   font-weight: 700;
-  letter-spacing: 1.8px;
   line-height: 1;
+  letter-spacing: 0.6px;
   text-transform: uppercase;
 }
 
-.uvapop__coupon-title::before,
-.uvapop__coupon-title::after {
-  content: "";
-  width: 54px;
-  height: 2px;
-  background: var(--uvapop-yellow);
+.uvapop__copy-area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  border-left: 2px dashed rgba(27, 67, 33, 0.7);
+  color: #1b4321;
+}
+
+.uvapop__copy-icon {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+
+.uvapop__coupon:hover {
+  filter: brightness(1.05);
+}
+
+.uvapop__coupon-code,
+.uvapop__coupon-feedback {
+  color: #1b4321;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.uvapop__coupon-code {
+  margin-top: 6px;
 }
 
 .uvapop__coupon-feedback {
   display: none;
+  position: absolute;
+  inset: 0;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
 }
 
-.uvapop__coupon.is-copied .uvapop__coupon-title {
-  display: none;
+.uvapop__coupon.is-copied .uvapop__coupon-body,
+.uvapop__coupon.is-copied .uvapop__copy-area {
+  visibility: hidden;
 }
 
 .uvapop__coupon.is-copied .uvapop__coupon-feedback {
   display: flex;
 }
 
-.uvapop__coupon-code {
-  margin-top: 8px;
-  color: var(--uvapop-yellow);
-  font-size: 34px;
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: 0.5px;
-  text-transform: uppercase;
-}
-
 .uvapop__cta {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: min(100%, 390px);
-  min-height: 52px;
-  margin: 0 0 16px;
-  padding: 12px 24px;
+  width: min(100%, 340px);
+  min-height: 48px;
+  margin: 0 0 14px;
+  padding: 10px 24px;
   border-radius: 8px;
-  background: var(--uvapop-green);
-  color: var(--uvapop-ink);
+  background: var(--uvapop-yellow);
+  color: #1b4321;
   font-family: var(--uvapop-font);
-  font-size: 22px;
+  font-size: 20px;
   font-weight: 800;
   line-height: 1;
-  letter-spacing: 1px;
+  letter-spacing: 0.8px;
   text-align: center;
   text-decoration: none;
   text-transform: uppercase;
@@ -247,11 +340,11 @@
 }
 
 .uvapop__legal {
-  max-width: 520px;
+  max-width: 500px;
   margin: 0;
   color: var(--uvapop-white);
   font-family: var(--uvapop-font);
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 500;
   line-height: 1.35;
 }
@@ -267,45 +360,56 @@
   }
 
   .uvapop__dialog {
-    padding: 44px 16px 20px;
+    padding: 32px 12px 14px;
   }
 
-  .uvapop__title {
-    font-size: 20px;
-    padding: 10px 12px;
+  .uvapop__frame {
+    padding: 42px 12px 14px;
+    border-radius: 22px;
   }
 
-  .uvapop__kicker {
+  .uvapop__logo {
+    width: 84px;
+  }
+
+  .uvapop__campaign {
+    margin-bottom: -14px;
+    font-size: clamp(108px, 32vw, 148px);
+    letter-spacing: -0.12em !important;
+  }
+
+  .uvapop__offer {
+    padding: 20px 12px 16px;
+    border-radius: 24px;
+  }
+
+  .uvapop__offer-label {
     font-size: 13px;
-    letter-spacing: 0.6px;
   }
 
-  .uvapop__offer-label,
   .uvapop__discount {
-    font-size: 12px;
-    letter-spacing: 0.4px;
+    font-size: 13px;
   }
 
   .uvapop__price {
-    font-size: 46px;
+    font-size: clamp(28px, 8.4vw, 36px);
+  }
+
+  .uvapop__coupon {
+    min-height: 70px;
   }
 
   .uvapop__coupon-code {
-    font-size: 26px;
+    font-size: 22px;
   }
 
-  .uvapop__coupon-title::before,
-  .uvapop__coupon-title::after {
-    width: 28px;
+  .uvapop__copy-area {
+    width: 50px;
   }
 
   .uvapop__cta {
     font-size: 18px;
-    min-height: 48px;
-  }
-
-  .uvapop__legal {
-    font-size: 10px;
+    min-height: 44px;
   }
 }
 
