@@ -1,9 +1,9 @@
 :root {
-  --uvapop-green: #398f46;
-  --uvapop-green-deep: #2f7539;
-  --uvapop-green-bar: #276230;
-  --uvapop-green-bar-end: #1b4321;
-  --uvapop-yellow: #fac700;
+  --uvapop-green: #f9378d;
+  --uvapop-green-deep: #c1125a;
+  --uvapop-green-bar: #d31966;
+  --uvapop-green-bar-end: #c1125a;
+  --uvapop-yellow: #fec604;
   --uvapop-white: #ffffff;
   --uvapop-font: "futura-pt", "Futura PT", Futura, Arial, Helvetica, sans-serif;
 }
@@ -137,7 +137,7 @@
   margin: 0;
   padding: 28px 22px 24px;
   border-radius: 36px;
-  background: linear-gradient(90deg, #2e7540 0%, var(--uvapop-green-bar) 48%, var(--uvapop-green-bar-end) 100%);
+  background: linear-gradient(90deg, #dd1d6d 0%, var(--uvapop-green-bar) 48%, var(--uvapop-green-bar-end) 100%);
 }
 
 .uvapop__offer-label,
@@ -213,10 +213,10 @@
   min-height: 78px;
   margin: 0 0 14px;
   padding: 0;
-  border: 2px dashed rgba(27, 67, 33, 0.8);
+  border: 2px dashed rgba(122, 12, 61, 0.8);
   border-radius: 12px;
   background: var(--uvapop-yellow);
-  color: #1b4321;
+  color: #7a0c3d;
   font-family: var(--uvapop-font);
   cursor: pointer;
   appearance: none;
@@ -255,7 +255,7 @@
 }
 
 .uvapop__coupon-title {
-  color: #1b4321;
+  color: #7a0c3d;
   font-size: 12px;
   font-weight: 700;
   line-height: 1;
@@ -268,8 +268,8 @@
   align-items: center;
   justify-content: center;
   width: 58px;
-  border-left: 2px dashed rgba(27, 67, 33, 0.7);
-  color: #1b4321;
+  border-left: 2px dashed rgba(122, 12, 61, 0.7);
+  color: #7a0c3d;
 }
 
 .uvapop__copy-icon {
@@ -284,7 +284,7 @@
 
 .uvapop__coupon-code,
 .uvapop__coupon-feedback {
-  color: #1b4321;
+  color: #7a0c3d;
   font-size: 28px;
   font-weight: 800;
   line-height: 1;
@@ -324,7 +324,7 @@
   padding: 10px 24px;
   border-radius: 8px;
   background: var(--uvapop-yellow);
-  color: #1b4321;
+  color: #7a0c3d;
   font-family: var(--uvapop-font);
   font-size: 20px;
   font-weight: 800;
